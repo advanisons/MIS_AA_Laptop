@@ -1,0 +1,241 @@
+﻿@page
+@model QRBarcode.Pages.VertivStickerModel
+@{
+    ViewData["Title"] = "Vertiv Sticker";
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- Include JsBarcode library -->
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+    <style>
+        button.print-button {
+            width: 40px;
+            height: 50px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            margin-left: 50%;
+        }
+
+            span.print-icon, span.print-icon::before, span.print-icon::after, button.print-button:hover .print-icon::after {
+                border: solid 3px black;
+            }
+
+                span.print-icon::after {
+                    border-width: 2px;
+                }
+
+        span.print-icon {
+            position: relative;
+            display: inline-block;
+            padding: 0;
+            margin-top: 10%;
+            width: 60%;
+            height: 35%;
+            background: #fff;
+            border-radius: 20% 20% 0 0;
+        }
+
+            span.print-icon::before {
+                content: " ";
+                position: absolute;
+                bottom: 100%;
+                left: 12%;
+                right: 12%;
+                height: 110%;
+                transition: height .2s .15s;
+            }
+
+            span.print-icon::after {
+                content: " ";
+                position: absolute;
+                top: 55%;
+                left: 12%;
+                right: 12%;
+                height: 0%;
+                background: #fff;
+                background-repeat: no-repeat;
+                background-size: 70% 90%;
+                background-position: center;
+                background-image: linear-gradient( to top, #fff 0, #fff 14%, #333 14%, #333 28%, #fff 28%, #fff 42%, #333 42%, #333 56%, #fff 56%, #fff 70%, #333 70%, #333 84%, #fff 84%, #fff 100% );
+                transition: height .2s, border-width 0s .2s, width 0s .2s;
+            }
+
+        button.print-button:hover {
+            cursor: pointer;
+        }
+
+            button.print-button:hover .print-icon::before {
+                height: 0px;
+                transition: height .2s;
+            }
+
+            button.print-button:hover .print-icon::after {
+                height: 120%;
+                transition: height .2s .15s, border-width 0s .16s;
+            }
+
+
+        .hide-button {
+            display: none;
+        }
+
+        svg {
+            width: 200px;
+        }
+
+        body,
+        p,
+        a,
+        span,
+        td {
+            font-size: 9pt;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            /* margin-left: 2em;
+            margin-right: 2em; */
+        }
+        .qr-wrapper {
+            position: relative;
+            display: inline-block;
+            background-color: white;
+            padding: 5px;
+        }
+
+            .qr-wrapper::after {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                z-index: 2;
+            }
+
+
+             .sticker {
+            width: 150mm;
+            height: 48mm;
+            /* padding-top: 2px; */
+          
+       /*  border: 1px solid #000; 
+        margin: 5px auto;
+        padding: 5px;
+        box-sizing: border-box;
+        page-break-inside: avoid; */
+    }
+/* 
+    @@media print {
+        body {
+            margin: 0;
+        }
+
+        .sticker {
+            page-break-inside: avoid;
+        }
+    } */
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+</head>
+
+<body>
+    @{
+
+        string type = "";
+        string effiency1 = "";
+        string effiency2 = "";
+
+    }
+
+    <button class="print-button" onclick="window.print()">
+        <span class="print-icon"></span>
+    </button>
+
+    @for (int i = 0; i < Model.TableData.Rows.Count; i++)
+    {
+
+        var row = Model.TableData.Rows[i];
+        var qrno = @Model.TableData.Rows[i]["QR_NO"];
+        var newqrno = "";
+
+        if (Model.TableData.Columns.Contains("NEW_QR"))
+        {
+            newqrno = row["NEW_QR"]?.ToString();
+        }
+
+        <div class="sticker">
+            <div class="row">
+                <span style="font-size:13px; font-weight: bold; padding-left:320px;">
+                    @Model.TableData.Rows[i]["COL_4"]
+                </span>
+            </div>
+            <div class="row">
+                <span style="font-size:13px; font-weight: bold; padding-left:320px;">
+                    @Model.TableData.Rows[i]["COL_2"]
+                </span>
+            </div>
+            <div class="row">
+                <span style="padding-left: 227px !important; font-size:13px; font-weight: bold;">
+                    @qrno
+                </span>
+
+            </div>
+
+
+
+            <div class="row">
+                <table>
+                    <tr>
+                        <td style="padding-top: 51px !important;padding-left: 120px !important; ">
+                            <div class="qrcode" id="qrcode-@qrno.ToString().Replace(" ", "").Replace("/", "").Replace(":", "")"
+                                 data-qrtext="@($"qrskn.in/?c=5&v=T&q={newqrno}")"
+                                 style="width: 54px; height: 54px;">
+                            </div>
+                        </td>
+                        <td style="padding-top: 93px;padding-left: 335px;">
+                            <span>
+                                @Model.TableData.Rows[i]["REV_NO"]
+                            </span>
+
+
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+
+
+        </div>
+    }
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>window.onload = function () {
+            document.querySelectorAll('.qrcode').forEach(function (el) {
+                const text = el.getAttribute('data-qrtext');
+                new QRCode(el, {
+                    text: text,
+                    width: 60,
+                    height: 60
+                });
+            });
+        };</script>
+
+</body>
+
+
+
+</html>

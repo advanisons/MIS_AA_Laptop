@@ -1,0 +1,8 @@
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/publish/securityhelper.dll
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/publish/securityhelper.deps.json
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/publish/securityhelper.pdb
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/publish/Microsoft.AspNetCore.WebUtilities.dll
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/publish/Microsoft.Extensions.Primitives.dll
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/publish/Microsoft.Net.Http.Headers.dll
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/publish/System.Text.Encodings.Web.dll
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/publish/runtimes/browser/lib/net6.0/System.Text.Encodings.Web.dll

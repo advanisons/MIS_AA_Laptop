@@ -1,0 +1,117 @@
+is_global = true
+build_property.TargetFramework = net7.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = QRBarcode
+build_property.RootNamespace = QRBarcode
+build_property.ProjectDir = C:\MISV2\MIS Services\QRBarcode\QRBarcode\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 7.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\MISV2\MIS Services\QRBarcode\QRBarcode
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 7.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/boxcreation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcYm94Y3JlYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/CraQC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3JhUUMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xCb3hQYWNraW5nUHJpbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/DamperSticker.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xEYW1wZXJTdGlja2VyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/GrillSticker.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xHcmlsbFN0aWNrZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/HepaSticker.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xIZXBhU3RpY2tlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/JobCartPrint.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xKb2JDYXJ0UHJpbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/M-G-RSticker.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xNLUctUlN0aWNrZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/M-Gsticker.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xNLUdzdGlja2VyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/TestCertificatePrint.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xUZXN0Q2VydGlmaWNhdGVQcmludC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/FineAirsys/VertivSticker.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmluZUFpcnN5c1xWZXJ0aXZTdGlja2VyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/LRLabel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTFJMYWJlbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/OnlyQR.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT25seVFSLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/Picklist.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGlja2xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/PO/SynergyPO.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUE9cU3luZXJneVBPLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/Rptech/AVControlBig.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUnB0ZWNoXEFWQ29udHJvbEJpZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/Rptech/RptPrintScan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUnB0ZWNoXFJwdFByaW50U2Nhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/MISV2/MIS Services/QRBarcode/QRBarcode/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-o24rooyhne

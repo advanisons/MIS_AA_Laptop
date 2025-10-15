@@ -1,0 +1,48 @@
+﻿<Properties StartupConfiguration="{9EF0062E-6B87-4155-B340-69F0AFD9C88B}|profile">
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/reportengine/reportengine/BusinessLayer/DashboardBAL.cs" relfile="reportengine/BusinessLayer/DashboardBAL.cs" line="53" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/reportengine/reportengine/Controllers/ReportEngineController.cs" relfile="reportengine/Controllers/ReportEngineController.cs" line="127" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/reportengine/reportengine/Controllers/ReportEngineController.cs" relfile="reportengine/Controllers/ReportEngineController.cs" line="270" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/reportengine/reportengine/Controllers/ReportEngineController.cs" relfile="reportengine/Controllers/ReportEngineController.cs" line="271" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/reportengine/reportengine/BusinessLayer/DashboardBAL.cs" relfile="reportengine/BusinessLayer/DashboardBAL.cs" line="182" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/reportengine/reportengine/BusinessLayer/DashboardBAL.cs" relfile="reportengine/BusinessLayer/DashboardBAL.cs" line="222" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/reportengine/reportengine/BusinessLayer/DashboardBAL.cs" relfile="reportengine/BusinessLayer/DashboardBAL.cs" line="192" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/reportengine/reportengine/BusinessLayer/DashboardBAL.cs" relfile="reportengine/BusinessLayer/DashboardBAL.cs" line="50" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.reportengine PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="reportengine/Controllers/ReportEngineController.cs">
+    <Files>
+      <File FileName="reportengine/Startup.cs" />
+      <File FileName="reportengine/Controllers/DashboardController.cs" />
+      <File FileName="reportengine/Model/mDashboard.cs" />
+      <File FileName="reportengine/BusinessLayer/DashboardBAL.cs" Line="182" Column="1" />
+      <File FileName="reportengine/DataAccessLayer/DashboardDAL.cs" />
+      <File FileName="reportengine/Program.cs" />
+      <File FileName="reportengine/Controllers/ReportEngineController.cs" Line="282" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="reportengine" expanded="True">
+            <Node name="reportengine" expanded="True">
+              <Node name="Dependencies" expanded="True" />
+              <Node name="Controllers" expanded="True">
+                <Node name="ReportEngineController.cs" selected="True" />
+              </Node>
+              <Node name="DataAccessLayer" expanded="True" />
+              <Node name="Model" expanded="True" />
+              <Node name="Param" expanded="True" />
+              <Node name="Properties" expanded="True" />
+              <Node name="appsettings.json" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

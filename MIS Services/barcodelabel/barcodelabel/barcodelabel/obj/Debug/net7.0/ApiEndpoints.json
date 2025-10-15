@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "barcodelabel.Controllers.LabelController",
+    "Method": "GetBarcodePrint",
+    "RelativePath": "api/Label/GetLabelData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pbar",
+        "Type": "barcodelabel.Param.Label.pLabelData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

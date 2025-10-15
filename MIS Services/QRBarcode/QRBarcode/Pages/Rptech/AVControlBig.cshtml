@@ -1,0 +1,327 @@
+﻿@page
+@model QRBarcode.Pages.Rptech.AVControlBigModel
+@{
+    ViewData["Title"] = "AV Control Big";
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- Include JsBarcode library -->
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        button.print-button {
+            width: 40px;
+            height: 50px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            margin-left: 50%;
+        }
+
+            span.print-icon, span.print-icon::before, span.print-icon::after, button.print-button:hover .print-icon::after {
+                border: solid 3px black;
+            }
+
+                span.print-icon::after {
+                    border-width: 2px;
+                }
+
+        span.print-icon {
+            position: relative;
+            display: inline-block;
+            padding: 0;
+            margin-top: 10%;
+            width: 60%;
+            height: 35%;
+            background: #fff;
+            border-radius: 20% 20% 0 0;
+        }
+
+            span.print-icon::before {
+                content: " ";
+                position: absolute;
+                bottom: 100%;
+                left: 12%;
+                right: 12%;
+                height: 110%;
+                transition: height .2s .15s;
+            }
+
+            span.print-icon::after {
+                content: " ";
+                position: absolute;
+                top: 55%;
+                left: 12%;
+                right: 12%;
+                height: 0%;
+                background: #fff;
+                background-repeat: no-repeat;
+                background-size: 70% 90%;
+                background-position: center;
+                background-image: linear-gradient( to top, #fff 0, #fff 14%, #333 14%, #333 28%, #fff 28%, #fff 42%, #333 42%, #333 56%, #fff 56%, #fff 70%, #333 70%, #333 84%, #fff 84%, #fff 100% );
+                transition: height .2s, border-width 0s .2s, width 0s .2s;
+            }
+
+        button.print-button:hover {
+            cursor: pointer;
+        }
+
+            button.print-button:hover .print-icon::before {
+                height: 0px;
+                transition: height .2s;
+            }
+
+            button.print-button:hover .print-icon::after {
+                height: 120%;
+                transition: height .2s .15s, border-width 0s .16s;
+            }
+
+
+        .hide-button {
+            display: none;
+        }
+
+        svg {
+            width: 200px; /* Control the overall width of the barcode */
+            /* You can adjust the width as per your requirement */
+        }
+
+       
+       
+
+
+        /* .page { */
+        /*     /* height: 947px; */ */
+        /*     padding-top: 10px; */
+        /*     page-break-before: avoid; */
+        /*     font-family: Arial */
+        /*     position: relative; */
+        /*     /* border-bottom: 1px solid #000; */ */
+
+       
+
+        /* } */
+        .page {
+            width: 8cm;
+            height: 4cm;
+            padding: 0;
+            margin: 0;
+            page-break-before: avoid;
+            page-break-inside: avoid;
+            page-break-after: auto;
+            position: relative;
+            font-family: Arial, sans-serif;
+        }
+
+
+
+
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+      
+
+
+       
+        td,
+        th {
+            /* border: 1px solid black; */
+            /* padding: 2px; */
+            text-align: left;
+        }
+
+        /* .header-table td, */
+        /* .footer-table td { */
+        /*     border: #000; */
+        /*     padding: 3px; */
+        /* } */
+
+        .title {
+            text-align: center;
+            font-weight: 900;
+            font-size: 30px;
+            color: #000;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .tdhide {
+            border: none;
+            border-color: white;
+        }
+
+        /* table, */
+        /* th, */
+        /* td { */
+        /*     border: 1px solid black; */
+        /* } */
+
+        .container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+            width: 100%;
+            padding-right: 0px;
+            padding-left: 0px;
+            margin-right: auto;
+            margin-left: auto;
+        }
+
+           
+    </style>
+
+
+</head>
+<body>
+
+    <button class="print-button" onclick="window.print()">
+        <span class="print-icon"></span>
+    </button>
+
+
+    @for (int i = 0; i < Model.TableData.Rows.Count; i++)
+    {
+
+        <div class="label" style="
+btid: @Model.TableDatabrcode.Rows[0]["BARCODE_TAMPLATE_ID"] ;
+tname: @Model.TableDatabrcode.Rows[0]["TAMPLATE_NAME"] ;
+labelcount: @Model.TableDatabrcode.Rows[0]["LABEL_COUNT"] ;
+font-family: @Model.TableDatabrcode.Rows[0]["FONT_FAMILY"] ;
+font-size1: @Model.TableDatabrcode.Rows[0]["FONT_SIZE_1"] ;
+font-weight1: @Model.TableDatabrcode.Rows[0]["FONT_WEIGHT_1"] ;
+font-size2: @Model.TableDatabrcode.Rows[0]["FONT_SIZE_2"] ;
+font-weight2: @Model.TableDatabrcode.Rows[0]["FONT_WEIGHT_2"] ;
+font-size3: @Model.TableDatabrcode.Rows[0]["FONT_SIZE_3"] ;
+font-weight3: @Model.TableDatabrcode.Rows[0]["FONT_WEIGHT_3"] ;
+line-height1: @Model.TableDatabrcode.Rows[0]["LINE_HEIGHT_1"] ;
+line-height2: @Model.TableDatabrcode.Rows[0]["LINE_HEIGHT_2"] ;
+line-height3: @Model.TableDatabrcode.Rows[0]["LINE_HEIGHT_3"] ;
+text-wrap: @Model.TableDatabrcode.Rows[0]["TEXT_WRAP"] ;
+padding-top: @Model.TableDatabrcode.Rows[0]["PADDING_TOP"] ;
+padding-bottom: @Model.TableDatabrcode.Rows[0]["PADDING_BOTTOM"] ;
+padding-left: @Model.TableDatabrcode.Rows[0]["PADDING_LEFT"] ;
+padding-right: @Model.TableDatabrcode.Rows[0]["PADDING_RIGHT"] ;
+margin-left: @Model.TableDatabrcode.Rows[0]["MARGIN_LEFT"] ;
+margin-right: @Model.TableDatabrcode.Rows[0]["MARGIN_RIGHT"] ;
+margin-top: @Model.TableDatabrcode.Rows[0]["MARGIN_TOP"] ;
+margin-bottom: @Model.TableDatabrcode.Rows[0]["MARGIN_BOTTOM"] ;
+label-height-value: @Model.TableDatabrcode.Rows[0]["LABEL_HEIGHT_VALUE"] ;
+label-width-value: @Model.TableDatabrcode.Rows[0]["LABEL_WIDTH_VALUE"] ;
+page-height-value: @Model.TableDatabrcode.Rows[0]["PAGE_HEIGHT_VALUE"] ;
+page-width-value: @Model.TableDatabrcode.Rows[0]["PAGE_WIDTH_VALUE"] ;
+show-img: @Model.TableDatabrcode.Rows[0]["SHOW_IMG"] ;
+isactive: @Model.TableDatabrcode.Rows[0]["ISACTIVE"] ;
+
+
+
+
+
+">
+
+       @*  <table>
+            <tr>
+                <!-- Left side: the data -->
+                <td style="width: 8cm; height: 4.1cm; vertical-align: top;">
+                    <div style="font-size: 10px; line-height: 1;letter-spacing: -0.1px;">
+                        <div>MFG By: @Model.TableData.Rows[i]["VADDRESS"]</div>
+                        <div>Importor: @Model.TableData.Rows[i]["IMPADDRESS"]</div>
+                        <div>Customer Complain: Customer Care, Logitech L Trade Center, BKC, Mumbai 400098</div>
+                        <div>Tel: @Model.TableData.Rows[i]["VMOBILE"]</div>
+                        <div>Email: @Model.TableData.Rows[i]["VEMAIL"]</div>
+                    </div>
+                </td>
+
+                <!-- Right side: the product details -->
+                <td style="width: 8cm; height: 4.1cm; vertical-align: top;">
+                    <div style="font-size: 10px; line-height: 1;letter-spacing: -0.1px;">
+                        <div>Generic Name: @Model.TableData.Rows[i]["PRD_DESCRIPTION"]</div>
+                        <div>VPN: @Model.TableData.Rows[i]["VPN"]</div>
+                        <div>Net Qty: @Model.TableData.Rows[i]["QTY"]</div>
+                        <div>Country of Origin: @Model.TableData.Rows[i]["COUNTRY"]</div>
+                        <div>Package Contain: @Model.TableData.Rows[i]["PACKAGE_CONTAINS"]</div>
+                        <div>MRP: @Model.TableData.Rows[i]["MRP"]</div>
+                        <div>Month/Year of Manufacture: @Model.TableData.Rows[i]["MFG_MONTH"]</div>
+                    </div>
+                </td>
+            </tr>
+        </table> *@
+
+
+
+
+      
+            @* <table style="width: 100%; height: 100%;"> *@
+            @*     <tr> *@
+            @*         <!-- Left side: the data --> *@
+            @*     <td style="width: 4cm; vertical-align: top;font-family: arial;"> *@
+            @*             <div style="font-size: 10px; line-height: 1; "> *@
+            @*                 <div><strong>MFG By: </strong> @Model.TableData.Rows[i]["VADDRESS"]</div> *@
+            @*                 <div><strong>Importor:</strong> @Model.TableData.Rows[i]["IMPADDRESS"]</div> *@
+            @*                 <div><strong>Customer Complain:</strong> Customer Care, Logitech L Trade Center, BKC, Mumbai 400098</div> *@
+            @*             <div><strong>Tel:</strong> @Model.TableData.Rows[i]["VMOBILE"]</div> *@
+            @*             <div><strong>Email:</strong> @Model.TableData.Rows[i]["VEMAIL"]</div> *@
+            @*             </div> *@
+            @*         </td> *@
+
+            @*         <!-- Right side: the product details --> *@
+            @*     <td style="width: 4cm; vertical-align: top;font-family: arial; "> *@
+            @*             <div style="font-size: 10px; line-height: 1;"> *@
+            @*             <div><strong>Generic Name: </strong>@Model.TableData.Rows[i]["PRD_DESCRIPTION"]</div> *@
+            @*             <div><strong>VPN:</strong> @Model.TableData.Rows[i]["VPN"]</div> *@
+            @*             <div><strong>Net Qty: </strong>@Model.TableData.Rows[i]["QTY"]</div> *@
+            @*             <div><strong>Country of Origin: </strong>@Model.TableData.Rows[i]["COUNTRY"]</div> *@
+            @*             <div><strong>Package Contain:</strong> @Model.TableData.Rows[i]["PACKAGE_CONTAINS"]</div> *@
+            @*             <div><strong>MRP:</strong> @Model.TableData.Rows[i]["MRP"]</div> *@
+            @*             <div><strong>Month/Year of Manufacture:</strong> @Model.TableData.Rows[i]["MFG_MONTH"]</div> *@
+            @*             </div> *@
+            @*         </td> *@
+            @*     </tr> *@
+            @* </table> *@
+
+            <table style="width:  @Model.TableDatabrcode.Rows[0]["LABEL_WIDTH_VALUE"] ; height:@Model.TableDatabrcode.Rows[0]["LABEL_HEIGHT_VALUE"];">
+                <tr>
+                    <!-- Left side: the data -->
+                    <td style="width:3.8cm; vertical-align: top;font-family: @Model.TableDatabrcode.Rows[0]["FONT_FAMILY"];padding-left: @Model.TableDatabrcode.Rows[0]["PADDING_LEFT"] ;padding-top:@Model.TableDatabrcode.Rows[0]["PADDING_TOP"]">
+                        <div style="font-size: @Model.TableDatabrcode.Rows[0]["FONT_SIZE_1"]; line-height:@Model.TableDatabrcode.Rows[0]["LINE_HEIGHT_1"]; ">
+                            <div><strong>MFG By: </strong> @Model.TableData.Rows[i]["VADDRESS"]</div>
+                            <div><strong>Importor:</strong> @Model.TableData.Rows[i]["IMPADDRESS"]</div>
+                            <div><strong>Customer Complain:</strong> Customer Care, Logitech L Trade Center, BKC, Mumbai 400098</div>
+                            <div><strong>Tel:</strong> @Model.TableData.Rows[i]["VMOBILE"]</div>
+                            <div><strong>Email:</strong> @Model.TableData.Rows[i]["VEMAIL"]</div>
+                        </div>
+                    </td>
+
+                    <!-- Right side: the product details -->
+                    <td style="width:4.2cm; vertical-align: top;font-family: @Model.TableDatabrcode.Rows[0]["FONT_FAMILY"];padding-left: @Model.TableDatabrcode.Rows[0]["PADDING_LEFT"] ;padding-top:@Model.TableDatabrcode.Rows[0]["PADDING_TOP"]">
+                        <div style="font-size: @Model.TableDatabrcode.Rows[0]["FONT_SIZE_1"]; line-height:@Model.TableDatabrcode.Rows[0]["LINE_HEIGHT_1"]; ">
+                            <div><strong>Generic Name: </strong>@Model.TableData.Rows[i]["PRD_DESCRIPTION"]</div>
+                            <div><strong>VPN:</strong> @Model.TableData.Rows[i]["VPN"]</div>
+                            <div><strong>Net Qty: </strong>@Model.TableData.Rows[i]["QTY"]</div>
+                            <div><strong>Country of Origin: </strong>@Model.TableData.Rows[i]["COUNTRY"]</div>
+                            <div><strong>Package Contain:</strong> @Model.TableData.Rows[i]["PACKAGE_CONTAINS"]</div>
+                            <div><strong>MRP:</strong> @Model.TableData.Rows[i]["MRP"]</div>
+                            <div><strong>Month/Year of Manufacture:</strong> @Model.TableData.Rows[i]["MFG_MONTH"]</div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+        
+        </div>
+    }
+</body>
+
+
+</html>

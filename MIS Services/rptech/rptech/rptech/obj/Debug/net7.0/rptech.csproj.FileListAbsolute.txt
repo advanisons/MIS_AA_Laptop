@@ -1,0 +1,187 @@
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.csproj.AssemblyReference.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.AssemblyInfoInputs.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.AssemblyInfo.cs
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.csproj.CoreCompileInputs.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.MvcApplicationPartsAssemblyInfo.cs
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.MvcApplicationPartsAssemblyInfo.cache
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/appsettings.Development.json
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/appsettings.json
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/rptech
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/rptech.deps.json
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/rptech.runtimeconfig.json
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/rptech.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/rptech.pdb
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/Microsoft.OpenApi.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/Newtonsoft.Json.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/runtimes/win-arm64/native/sni.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/runtimes/win-x64/native/sni.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/runtimes/win-x86/native/sni.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/clib.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/DataAccessLibrary.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/dataclass.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/globalservices.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/clib.pdb
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/DataAccessLibrary.pdb
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/globalservices.pdb
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net7.0/dataclass.pdb
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/staticwebassets/msbuild.rptech.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/staticwebassets/msbuild.build.rptech.props
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.rptech.props
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.rptech.props
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/staticwebassets.pack.json
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/staticwebassets.build.json
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/staticwebassets.development.json
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/scopedcss/bundle/rptech.styles.css
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.csproj.CopyComplete
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.dll
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/refint/rptech.dll
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.pdb
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/rptech.genruntimeconfig.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net7.0/ref/rptech.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\appsettings.Development.json
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\appsettings.json
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\rptech.exe
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\rptech.deps.json
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\rptech.runtimeconfig.json
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\rptech.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\rptech.pdb
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\Newtonsoft.Json.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\System.Data.SqlClient.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\clib.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\DataAccessLibrary.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\dataclass.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\globalservices.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\clib.pdb
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\DataAccessLibrary.pdb
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\globalservices.pdb
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\bin\Debug\net7.0\dataclass.pdb
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.csproj.AssemblyReference.cache
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.AssemblyInfoInputs.cache
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.AssemblyInfo.cs
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.csproj.CoreCompileInputs.cache
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.MvcApplicationPartsAssemblyInfo.cs
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.MvcApplicationPartsAssemblyInfo.cache
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.rptech.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.build.rptech.props
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.rptech.props
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.rptech.props
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\staticwebassets.pack.json
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\staticwebassets.build.json
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\staticwebassets.development.json
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\scopedcss\bundle\rptech.styles.css
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.csproj.CopyComplete
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\refint\rptech.dll
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.pdb
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\rptech.genruntimeconfig.cache
+D:\Sejal\Brick Code\6\brick_services\rptech\rptech\obj\Debug\net7.0\ref\rptech.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\appsettings.Development.json
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\appsettings.json
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.staticwebassets.endpoints.json
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.exe
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.deps.json
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.runtimeconfig.json
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.pdb
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Newtonsoft.Json.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\RestSharp.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\RestSharp.Serializers.SystemTextJson.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\System.Data.SqlClient.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\DataAccessLibrary.dll
+C:\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\DataAccessLibrary.pdb
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.csproj.AssemblyReference.cache
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.GeneratedMSBuildEditorConfig.editorconfig
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.AssemblyInfoInputs.cache
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.AssemblyInfo.cs
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.csproj.CoreCompileInputs.cache
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.MvcApplicationPartsAssemblyInfo.cs
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.MvcApplicationPartsAssemblyInfo.cache
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\scopedcss\bundle\rptech.styles.css
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.build.json
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.development.json
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.rptech.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.rptech.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.build.rptech.props
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.rptech.props
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.rptech.props
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.pack.json
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.csproj.Up2Date
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.dll
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\refint\rptech.dll
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.pdb
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.genruntimeconfig.cache
+C:\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\ref\rptech.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\appsettings.Development.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\appsettings.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.staticwebassets.endpoints.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.exe
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.deps.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.runtimeconfig.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\rptech.pdb
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Newtonsoft.Json.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\RestSharp.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\RestSharp.Serializers.SystemTextJson.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\DataAccessLibrary.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\bin\Debug\net7.0\DataAccessLibrary.pdb
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.csproj.AssemblyReference.cache
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.GeneratedMSBuildEditorConfig.editorconfig
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.AssemblyInfoInputs.cache
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.AssemblyInfo.cs
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.csproj.CoreCompileInputs.cache
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.MvcApplicationPartsAssemblyInfo.cs
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.MvcApplicationPartsAssemblyInfo.cache
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\scopedcss\bundle\rptech.styles.css
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.build.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.development.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.csproj.Up2Date
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\refint\rptech.dll
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.pdb
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\rptech.genruntimeconfig.cache
+C:\MISV2\MIS Services\rptech\rptech\rptech\obj\Debug\net7.0\ref\rptech.dll

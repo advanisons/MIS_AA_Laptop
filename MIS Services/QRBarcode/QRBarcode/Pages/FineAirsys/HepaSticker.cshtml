@@ -1,0 +1,347 @@
+﻿@page
+@model QRBarcode.Pages.HepaStickerModel
+@{
+    ViewData["Title"] = "Hepa Sticker";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- Include JsBarcode library -->
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+ 
+    <style>
+        button.print-button {
+            width: 40px;
+            height: 50px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            margin-left: 50%;
+        }
+
+            span.print-icon, span.print-icon::before, span.print-icon::after, button.print-button:hover .print-icon::after {
+                border: solid 3px black;
+            }
+
+                span.print-icon::after {
+                    border-width: 2px;
+                }
+
+        span.print-icon {
+            position: relative;
+            display: inline-block;
+            padding: 0;
+            margin-top: 10%;
+            width: 60%;
+            height: 35%;
+            background: #fff;
+            border-radius: 20% 20% 0 0;
+        }
+
+            span.print-icon::before {
+                content: " ";
+                position: absolute;
+                bottom: 100%;
+                left: 12%;
+                right: 12%;
+                height: 110%;
+                transition: height .2s .15s;
+            }
+
+            span.print-icon::after {
+                content: " ";
+                position: absolute;
+                top: 55%;
+                left: 12%;
+                right: 12%;
+                height: 0%;
+                background: #fff;
+                background-repeat: no-repeat;
+                background-size: 70% 90%;
+                background-position: center;
+                background-image: linear-gradient( to top, #fff 0, #fff 14%, #333 14%, #333 28%, #fff 28%, #fff 42%, #333 42%, #333 56%, #fff 56%, #fff 70%, #333 70%, #333 84%, #fff 84%, #fff 100% );
+                transition: height .2s, border-width 0s .2s, width 0s .2s;
+            }
+
+        button.print-button:hover {
+            cursor: pointer;
+        }
+
+            button.print-button:hover .print-icon::before {
+                height: 0px;
+                transition: height .2s;
+            }
+
+            button.print-button:hover .print-icon::after {
+                height: 120%;
+                transition: height .2s .15s, border-width 0s .16s;
+            }
+
+
+        .hide-button {
+            display: none;
+        }
+
+        svg {
+            width: 200px; /* Control the overall width of the barcode */
+            /* You can adjust the width as per your requirement */
+        }
+
+        body,
+        p,
+        a,
+        span,
+        td {
+            font-size: 9pt;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            margin-left: 2em;
+            margin-right: 2em;
+           
+        }
+
+   
+
+        .page {
+            /* height: 947px; */
+            padding-top: 1px;
+            page-break-before: avoid;
+            font-family: Arial, Helvetica, sans-serif;
+            position: relative;
+            /* border-bottom: 1px solid #000; */
+        }
+
+        /* hr { */
+        /*     border-color: #000; */
+        /*     border-style: solid; */
+        /*     border-width: 1px 0 0; */
+        /*     clear: both; */
+        /*     margin: 0; */
+        /*     height: 0; */
+        /* } */
+
+        table {
+            /* border-collapse: collapse; */
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+
+        td,
+        th {
+            /* border: 1px solid black; */
+            padding: 2px;
+            text-align: left;
+        }
+
+        /* .header-table td, */
+        /* .footer-table td { */
+        /*     border: #000; */
+        /*     padding: 3px; */
+        /* } */
+
+        .title {
+            text-align: center;
+            font-weight: 900;
+            font-size: 30px;
+            color: #000;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .tdhide {
+            border: none;
+            border-color: white;
+        }
+
+        /* table, */
+        /* th, */
+        /* td { */
+        /*     border: 1px solid black; */
+        /* } */
+      
+        .qr-wrapper {
+            position: relative;
+            display: inline-block;
+            background-color: white;
+            padding: 5px;
+        }
+
+            .qr-wrapper::after {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                z-index: 2;
+            }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+</head>
+<body>
+    @{
+       
+        string type = "";
+        string effiency1 = "";
+        string effiency2 = "";
+
+    }
+
+    <button class="print-button" onclick="window.print()">
+        <span class="print-icon"></span>
+    </button>
+
+
+    @for (int i = 0; i < Model.TableData.Rows.Count; i++)
+        {
+            var row = Model.TableData.Rows[i];
+
+            var typeValue = Convert.ToString(Model.TableData.Rows[i]["TYPE"])?.Trim().ToUpper(); // normalize casing and trim
+            switch (typeValue)
+            {
+                case "FLANGE TYPE":
+                    type = "F";
+                    break;
+                case "BOX TYPE":
+                    type = "B";
+                    break;
+                default:
+                    type = "";
+                    break;
+
+            }
+
+            var effiency = Model.TableData.Rows[i]["COL_7"];
+
+
+
+
+
+
+            if (effiency.ToString().Contains("DOWN TO"))
+            {
+
+                string[] effiencydata = effiency.ToString().Split("DOWN TO");
+                effiency1 = effiencydata[0];
+                effiency2 = effiencydata[1];
+            }
+            else if (effiency.ToString().Contains("DWN TO"))
+            {
+
+                string[] effiencydata = effiency.ToString().Split("DWN TO");
+                effiency1 = effiencydata[0];
+                effiency2 = effiencydata[1];
+            }
+            else
+            {
+                effiency1 = effiency.ToString();
+                effiency2 = ""; 
+            }
+
+            var qrno = @Model.TableData.Rows[i]["QR_NO"];
+            var newqrno = @Model.TableData.Rows[i]["NEW_QR"];
+
+        <table>
+          
+
+            <tr class="qr-code-container">
+                <td style=" vertical-align: middle; text-align: center;">
+                    <div id="qrcode-@qrno.ToString().Replace(" ", "").Replace("/", "").Replace(":", "")"
+                         class="qrcode"
+                         data-qrtext="@($"qrskn.in/?c=5&v=T&q={@newqrno}")"
+                         style="width: 45px; height: 45px;padding: 1px;">
+                    </div>
+                </td>
+            </tr>
+
+
+            <tr style=" text-align: center;">
+                <td colspan="3" style="font-size:21px; font-weight: bold;padding-left: 102px;">
+                    @Model.TableData.Rows[i]["GRADE"] &nbsp;&nbsp;&nbsp;@Model.TableData.Rows[i]["COL_1"]
+                </td>
+            </tr>
+
+            <tr style=" font-weight: bold;">
+                <td colspan="2" style="font-size:12px; padding-left:75px;">
+                    @Model.TableData.Rows[i]["DT"]
+                </td>
+                <td style="font-size:12px; text-align: center;    padding-left: 20px;">
+                    @Model.TableData.Rows[i]["COL_3"]
+                </td>
+            </tr>
+
+            <tr style=" font-weight: bold;">
+                <td colspan="2" style="font-size:12px; padding-left:75px;">
+                    @Model.TableData.Rows[i]["QR_NO"]
+                </td>
+                <td style="font-size:12px; text-align: center;    padding-left: 10px;">
+                    @Model.TableData.Rows[i]["COL_5"]
+                </td>
+            </tr>
+
+            <tr style=" font-weight: bold;">
+                <td colspan="2" style="font-size:12px; padding-left:75px;    padding-top: 17px;">
+                    @Model.TableData.Rows[i]["COL_2"]
+                </td>
+                <td style="font-size:12px; text-align: center;    padding-left: 10px;">
+                    @Model.TableData.Rows[i]["COL_6"]
+                </td>
+            </tr>
+
+            <tr style="font-weight: 400;">
+                <td style="font-size:13px; width:50%; padding-left:95px;">@Model.TableData.Rows[i]["OPT"]</td>
+                <td style="font-size:13px; width:25%; padding-left:35px;">@Model.TableData.Rows[i]["MOC"]</td>
+                <td style="font-size:13px; width:25%; padding-left:28px;">@type</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td style="font-size:13px; width:50%; padding-left:75px;    padding-top: 6px;">@effiency1</td>
+                <td style="font-size:13px; width:25%; padding-left:10px;">@effiency2</td> 
+                <td style="font-size:11px; width:25%; white-space:nowrap; text-align:center;">
+                      @Model.TableData.Rows[i]["USERNAME"]
+                </td>
+            </tr>
+
+        </table>
+
+    }
+
+
+
+
+
+
+
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+    window.onload = function () {
+            document.querySelectorAll('.qrcode').forEach(function (el) {
+                const text = el.getAttribute('data-qrtext');
+                new QRCode(el, {
+                text: text,
+                width: 50,
+                height: 50
+            });
+            });
+        };
+</script>
+
+</script>
+</html>

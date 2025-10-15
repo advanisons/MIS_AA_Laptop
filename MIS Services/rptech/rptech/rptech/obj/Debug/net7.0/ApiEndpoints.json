@@ -1,0 +1,502 @@
+[
+  {
+    "ContainingType": "rptech.Controllers.BlueDartController",
+    "Method": "BlueDartT",
+    "RelativePath": "api/BlueDart/BlueDartToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_cu",
+        "Type": "rptech.Param.pBlueDart",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.BTPriceUploadController",
+    "Method": "BTPriceUpload",
+    "RelativePath": "api/BTPriceUpload/BTPriceUpload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.BTPriceUploadController",
+    "Method": "DeleteBTPrice",
+    "RelativePath": "api/BTPriceUpload/DeleteBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "rptech.Param.pDeleteBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.BTPriceUploadController",
+    "Method": "GetBTPrice",
+    "RelativePath": "api/BTPriceUpload/GetBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_grd",
+        "Type": "rptech.Param.pBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.BTPriceUploadController",
+    "Method": "UpdateStatusBTPrice",
+    "RelativePath": "api/BTPriceUpload/UpdateStatusBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "rptech.Param.pupdatestatusBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.OrderLoadingController",
+    "Method": "InsertOrderLoading",
+    "RelativePath": "api/OrderLoading/InsOrderLoading",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Tokan",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Data",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ContentType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ContentDisposition",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Headers",
+        "Type": "Microsoft.AspNetCore.Http.IHeaderDictionary",
+        "IsRequired": false
+      },
+      {
+        "Name": "Length",
+        "Type": "System.Int64",
+        "IsRequired": false
+      },
+      {
+        "Name": "Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FileName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.OrderLoadingController",
+    "Method": "Orderloding",
+    "RelativePath": "api/OrderLoading/Orderloding",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.OrderLoadingController",
+    "Method": "OrderLoding",
+    "RelativePath": "api/OrderLoading/OrderlodingDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_us",
+        "Type": "rptech.Param.pOrderloding",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.OrderLoadingController",
+    "Method": "OrderLodingbh",
+    "RelativePath": "api/OrderLoading/OrderlodingDetailsBH",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_us",
+        "Type": "rptech.Param.pOrderloding",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.OrderLoadingController",
+    "Method": "SaveOrderData",
+    "RelativePath": "api/OrderLoading/SaveAdminOrderLoading",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ContentType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ContentDisposition",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Headers",
+        "Type": "Microsoft.AspNetCore.Http.IHeaderDictionary",
+        "IsRequired": false
+      },
+      {
+        "Name": "Length",
+        "Type": "System.Int64",
+        "IsRequired": false
+      },
+      {
+        "Name": "Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FileName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "OId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Remark",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Tokan",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.OrderLoadingController",
+    "Method": "SaveOrderDataBH",
+    "RelativePath": "api/OrderLoading/SaveAdminOrderLoadingBH",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "OId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Remark",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Tokan",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.RebateSlabController",
+    "Method": "GetRebateList",
+    "RelativePath": "api/RebateSlab/GetRebSlabList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ppa",
+        "Type": "rptech.Param.pRebateSlab",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.RebateSlabController",
+    "Method": "GetRebSlabMaster",
+    "RelativePath": "api/RebateSlab/GetRebSlabMaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_prsm",
+        "Type": "rptech.Param.pRebateSlab",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.RebClaimQTYController",
+    "Method": "GetRebateList",
+    "RelativePath": "api/RebClaimQTY/GetRebClaimQtyList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ppa",
+        "Type": "rptech.Param.pRebateClaimQty",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.RebSchemeMasterController",
+    "Method": "GetRebateList",
+    "RelativePath": "api/RebSchemeMaster/GetRebateList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ppa",
+        "Type": "rptech.Param.pRebList",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.RebSchemeMasterController",
+    "Method": "RebSchemeMasterSave",
+    "RelativePath": "api/RebSchemeMaster/RebSchemeMasterSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.RebSchemeMasterController",
+    "Method": "RebSchemeMasterUpdate",
+    "RelativePath": "api/RebSchemeMaster/RebSchemeMasterUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.RebSKUUploadController",
+    "Method": "GetRebateList",
+    "RelativePath": "api/RebSKUUpload/GetRebateSKUList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ppa",
+        "Type": "rptech.Param.pRebSKU",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.RebSKUUploadController",
+    "Method": "RebSKUUpload",
+    "RelativePath": "api/RebSKUUpload/RebSKUUpload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.TargetAchController",
+    "Method": "GetTarget",
+    "RelativePath": "api/TargetAch/GetTarget",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_gt",
+        "Type": "rptech.Param.ptarget",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.TargetAchController",
+    "Method": "GetTarVsAch",
+    "RelativePath": "api/TargetAch/GetTarVsAch",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ptva",
+        "Type": "rptech.Param.pTarVsAch",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.TargetAchController",
+    "Method": "INCUpload",
+    "RelativePath": "api/TargetAch/INCUpload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.TargetAchController",
+    "Method": "targetUpload",
+    "RelativePath": "api/TargetAch/TargetledgerSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.TargetAchController",
+    "Method": "TargetMonthReports",
+    "RelativePath": "api/TargetAch/TargetMonthReports",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ptva",
+        "Type": "rptech.Param.pTargetreport",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.TargetAchController",
+    "Method": "TargetQuarterReports",
+    "RelativePath": "api/TargetAch/TargetQuarterReports",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ptva",
+        "Type": "rptech.Param.pTargetreport",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.TargetAchController",
+    "Method": "GetTarVsAch",
+    "RelativePath": "api/TargetAch/TargetReports",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ptva",
+        "Type": "rptech.Param.pTargetreport",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "rptech.Controllers.YearsController",
+    "Method": "GetMonthsList",
+    "RelativePath": "api/Years/GetMonthsList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ppa",
+        "Type": "rptech.Param.pYears",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

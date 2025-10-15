@@ -1,0 +1,178 @@
+[
+  {
+    "ContainingType": "login.Controllers.LicenseController",
+    "Method": "LicenseGenerateSave",
+    "RelativePath": "api/License/LicenseGenerateSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pls",
+        "Type": "login.Param.pLicence",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.LoginController",
+    "Method": "CheckAuthentication",
+    "RelativePath": "api/Login/CheckAuthentication",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pcl",
+        "Type": "login.Param.pLogin\u002BpCheckLogin",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.LoginController",
+    "Method": "CheckLogin",
+    "RelativePath": "api/Login/CheckLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pcl",
+        "Type": "login.Param.pLogin\u002BpCheckLogin",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.LoginController",
+    "Method": "GetUserProfile",
+    "RelativePath": "api/Login/GetUserProfile",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pGup",
+        "Type": "login.Param.pLogin\u002BpGetUserProfile",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.MenuControllers.MenuController",
+    "Method": "GetMenu",
+    "RelativePath": "api/Menu/Menu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_lcm",
+        "Type": "login.Param.pLogin\u002BpGetLoginCredentials",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.ResetPasswordController",
+    "Method": "GetEmailidList",
+    "RelativePath": "api/ResetPassword/ResetPassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pel",
+        "Type": "login.Param.pemailidlist",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.ResetPasswordController",
+    "Method": "UsrChangePassword",
+    "RelativePath": "api/ResetPassword/UsrChangePassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pucp",
+        "Type": "login.Param.pusrchangepass",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.ServerController",
+    "Method": "GetRegisterList",
+    "RelativePath": "api/Server/GetRegisterList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pl",
+        "Type": "login.Param.pregisterlist",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.ServerController",
+    "Method": "GetServerCompanyList",
+    "RelativePath": "api/Server/GetServerCompanyList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pl",
+        "Type": "login.Param.pservercompanylist",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.ServerController",
+    "Method": "LicenseGenerateSave",
+    "RelativePath": "api/Server/LicenseGenerateSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pls",
+        "Type": "login.Param.pLicence",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "login.Controllers.ServerController",
+    "Method": "ServerActiveUpdate",
+    "RelativePath": "api/Server/ServerActiveUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pua",
+        "Type": "login.Param.pServerUserActiveInactive",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,94 @@
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\appsettings.Development.json
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\appsettings.json
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\wms.exe
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\wms.deps.json
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\wms.runtimeconfig.json
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\wms.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\wms.pdb
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\System.Data.SqlClient.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\clib.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\dataclass.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\globalservices.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\clib.pdb
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\globalservices.pdb
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\dataclass.pdb
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.csproj.AssemblyReference.cache
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.GeneratedMSBuildEditorConfig.editorconfig
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.AssemblyInfoInputs.cache
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.AssemblyInfo.cs
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.csproj.CoreCompileInputs.cache
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.MvcApplicationPartsAssemblyInfo.cs
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.MvcApplicationPartsAssemblyInfo.cache
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.wms.Microsoft.AspNetCore.StaticWebAssets.props
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.build.wms.props
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.wms.props
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.wms.props
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\staticwebassets.pack.json
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\staticwebassets.build.json
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\staticwebassets.development.json
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\scopedcss\bundle\wms.styles.css
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.csproj.CopyComplete
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\refint\wms.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.pdb
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\wms.genruntimeconfig.cache
+C:\sejal\New Angular Patch\brick_services\wms\wms\obj\Debug\net7.0\ref\wms.dll
+C:\sejal\New Angular Patch\brick_services\wms\wms\bin\Debug\net7.0\Newtonsoft.Json.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\appsettings.Development.json
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\appsettings.json
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\wms.staticwebassets.endpoints.json
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\wms.exe
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\wms.deps.json
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\wms.runtimeconfig.json
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\wms.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\wms.pdb
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\Microsoft.OpenApi.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\Newtonsoft.Json.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\System.Data.SqlClient.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\clib.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\dataclass.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\globalservices.dll
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\clib.pdb
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\globalservices.pdb
+E:\NEW Brick\brickservices\wms\wms\bin\Debug\net7.0\dataclass.pdb
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.csproj.AssemblyReference.cache
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.GeneratedMSBuildEditorConfig.editorconfig
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.AssemblyInfoInputs.cache
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.AssemblyInfo.cs
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.csproj.CoreCompileInputs.cache
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.MvcApplicationPartsAssemblyInfo.cs
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.MvcApplicationPartsAssemblyInfo.cache
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\scopedcss\bundle\wms.styles.css
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets.build.json
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets.development.json
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.wms.Microsoft.AspNetCore.StaticWebAssets.props
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.wms.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.build.wms.props
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.wms.props
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.wms.props
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets.pack.json
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.csproj.Up2Date
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.dll
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\refint\wms.dll
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.pdb
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\wms.genruntimeconfig.cache
+E:\NEW Brick\brickservices\wms\wms\obj\Debug\net7.0\ref\wms.dll

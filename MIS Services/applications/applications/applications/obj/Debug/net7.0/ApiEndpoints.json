@@ -1,0 +1,390 @@
+[
+  {
+    "ContainingType": "applications.Controllers.CommonController",
+    "Method": "ActiveUpdate",
+    "RelativePath": "api/Common/ActiveUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pua",
+        "Type": "applications.Param.pCommon\u002BpActive",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.DefaultSettingControllers.DefaultSettingController",
+    "Method": "DefaultControls",
+    "RelativePath": "api/DefaultSetting/DefaultControls",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "applications.Param.pDefaultSetting\u002BpDefaultctl",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.DefaultSettingControllers.DefaultSettingController",
+    "Method": "MenuFields",
+    "RelativePath": "api/DefaultSetting/MenuField",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pmf",
+        "Type": "applications.Param.pDefaultSetting\u002BpMenuFieldParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.DefaultSettingControllers.DefaultSettingController",
+    "Method": "ServerMenuField",
+    "RelativePath": "api/DefaultSetting/ServerMenuField",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pmf",
+        "Type": "applications.Param.pDefaultSetting\u002BpServerMenuFieldParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.DefaultSettingControllers.DefaultSettingController",
+    "Method": "UpdateDefaultControl",
+    "RelativePath": "api/DefaultSetting/UpdateDefaultControl",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "applications.Param.pDefaultSetting\u002Bpdefaultsetting",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.DefaultSettingControllers.DefaultSettingController",
+    "Method": "UpdateMenufieldp",
+    "RelativePath": "api/DefaultSetting/UpdateMenufield",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "applications.Param.pDefaultSetting\u002Bpmenusetting",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.HelpController",
+    "Method": "GetGrade",
+    "RelativePath": "api/Help/GetMenuhelp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_gmh",
+        "Type": "applications.Param.pMenuhelp",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.HelpController",
+    "Method": "SaveMenuhelp",
+    "RelativePath": "api/Help/SaveMenuhelp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_psmh",
+        "Type": "applications.Param.psavemenuhelp",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.HelpController",
+    "Method": "UpdateMenuhelp",
+    "RelativePath": "api/Help/UpdateMenuhelp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_psmh",
+        "Type": "applications.Param.psavemenuhelp",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.LocationCredentialsController",
+    "Method": "GetRole",
+    "RelativePath": "api/LocationCredentials/GetLocationCredentials",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_plocc",
+        "Type": "applications.Param.pGetLocationCredentials",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.MenuControllers.MenuController",
+    "Method": "DeletDuplicate",
+    "RelativePath": "api/Menu/DeletDuplicate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "applications.Param.pMenu\u002Bdeleterow",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.MenuControllers.MenuController",
+    "Method": "GetUserMenu",
+    "RelativePath": "api/Menu/GetUserMenu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "applications.Param.pMenu\u002BpUserMenulistt",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.MenuControllers.MenuController",
+    "Method": "GetUserMenuGrid",
+    "RelativePath": "api/Menu/GetUserMenuGrid",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "applications.Param.pMenu\u002BpUserMenulistt",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.MenuControllers.MenuController",
+    "Method": "GetUserMenuSave",
+    "RelativePath": "api/Menu/GetUserMenuSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.MenuControllers.MenuController",
+    "Method": "GetUserMenuUpdate",
+    "RelativePath": "api/Menu/GetUserMenuUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.MenuControllers.MenuController",
+    "Method": "GetMenu",
+    "RelativePath": "api/Menu/Menu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_lcm",
+        "Type": "applications.Param.pMenu\u002BpGetLoginCredentials",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.RoleController",
+    "Method": "DeleteRole",
+    "RelativePath": "api/Role/DeleteRole",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pd",
+        "Type": "applications.Param.pRoleDelete",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.RoleController",
+    "Method": "GetRole",
+    "RelativePath": "api/Role/GetRole",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_grd",
+        "Type": "applications.Param.pGetRole",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.RoleController",
+    "Method": "RoleModuleMappingSave",
+    "RelativePath": "api/Role/RoleModuleMappingSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_prums",
+        "Type": "applications.Param.pRoleModuleMappingSave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.RoleController",
+    "Method": "RoleModuleMappingUpdate",
+    "RelativePath": "api/Role/RoleModuleMappingUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_prums",
+        "Type": "applications.Param.pRoleModuleMappingUpdate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.RoleController",
+    "Method": "RoleSave",
+    "RelativePath": "api/Role/RoleSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pls",
+        "Type": "applications.Param.pRoleSave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.RoleController",
+    "Method": "RoleUpadte",
+    "RelativePath": "api/Role/RoleUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pls",
+        "Type": "applications.Param.pRoleUpadte",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.RoleController",
+    "Method": "UserRoleMappingSave",
+    "RelativePath": "api/Role/UserRoleMappingSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pmlrs",
+        "Type": "applications.Param.pUserRoleMappingSave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.RoleController",
+    "Method": "Userrolerightsave",
+    "RelativePath": "api/Role/Userrolerightsave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pl",
+        "Type": "applications.Param.pRolerightSave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "applications.Controllers.UserController",
+    "Method": "GetUser",
+    "RelativePath": "api/User/GetUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pU",
+        "Type": "applications.Param.pUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

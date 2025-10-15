@@ -1,0 +1,3 @@
+/Users/dj/Projects/securityhelper/bin/Release/net6.0/publish/securityhelper.dll
+/Users/dj/Projects/securityhelper/bin/Release/net6.0/publish/securityhelper.deps.json
+/Users/dj/Projects/securityhelper/bin/Release/net6.0/publish/securityhelper.pdb

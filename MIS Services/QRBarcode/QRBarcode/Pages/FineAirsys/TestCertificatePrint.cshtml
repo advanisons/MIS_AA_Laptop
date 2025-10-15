@@ -1,0 +1,271 @@
+﻿@page
+@model QRBarcode.Pages.FineAirsys.TestCertificatePrintModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Test Certificate - FINE AIRSYS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Verdana;
+            font-size: 14px;
+            /*   margin: 28px; */
+        }
+
+        .print-icon-container {
+            position: absolute;
+            top: 2px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1000;
+        }
+
+            .print-icon-container i {
+                font-size: 24px;
+                color: #286b64;
+                cursor: pointer;
+                padding: 10px;
+                border-radius: 10%;
+                transition: background-color 0.3s ease, transform 0.2s ease;
+            }
+
+                .print-icon-container i:hover {
+                    background-color: #d6eaf8;
+                    transform: scale(1.1);
+                }
+
+        .record-page {
+            margin-top: 0;
+            padding-top: 0;
+            page-break-before: always;
+        }
+
+            .record-page:first-of-type {
+                page-break-before: auto;
+            }
+
+        .header-section {
+            text-align: center;
+            height: 190px;
+            padding-top: 3%;
+            /*   margin-bottom: 10px;
+            padding-bottom: 10px; */
+        }
+
+        .company-info {
+            line-height: 1.4;
+        }
+
+        .company-name {
+            font-size: 35px;
+            font-weight: bold;
+            color: #286b64;
+            margin-bottom: 5px;
+            margin-top: 5px;
+            text-transform: uppercase;
+        }
+
+        .company-address {
+            font-size: 13px;
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            /* margin-left: 5px; */
+        }
+
+        table, th, td {
+            border: none;
+        }
+
+        .colcss {
+            padding-left: 33px;
+            width: 35%;
+        }
+
+        .colvaulecss {
+            width: 55%;
+        }
+
+        th, td {
+            text-align: left;
+        }
+
+        tfoot td {
+            font-weight: bold;
+            margin-left: 25px;
+        }
+        .title-name {
+            font-size:28px;
+            color:#286b84;
+            text-align:center;
+            padding:10px;
+        }
+        @@media print {
+            body {
+                margin: 0;
+                padding-top: 3%;
+            }
+
+            .record-page {
+                page-break-before: always;
+                /*  margin: 0;
+                padding: 10px; */
+            }
+
+                .record-page:first-of-type {
+                    page-break-before: auto;
+                }
+
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="print-icon-container no-print">
+        <i class="fa fa-print" onclick="window.print()"></i>
+    </div>
+
+    @{
+        int srNo = 0; // declare once outside loop
+    }
+
+    @for (int i = 0; i < Model.TableData.Rows.Count; i++)
+        {
+            srNo = 0;
+            var row = Model.TableData.Rows[i];
+            string TCGrpNo = "";
+            string TCDate = "";
+            string  TCcount = "";
+            string TCserialno = "";
+        <div class="@(i > 0 ? "record-page" : "")">
+            <div class="header-section">
+                <div class="company-info">
+                    <div class="company-name">
+                        @if (Model.glbtransdata != null && Model.glbtransdata.Rows.Count > 0)
+                        {
+                            var d = Model.glbtransdata.Rows[0];
+                            <div>@d["PRINT_NAME"]</div>
+                        }
+                    </div>
+
+                    <div class="company-address">
+                        @if (Model.glbtransdata != null && Model.glbtransdata.Rows.Count > 0)
+                        {
+                            var d = Model.glbtransdata.Rows[0];
+                            <div>@d["ADDRESS"], @d["CITY"] - @d["ZIP"]</div>
+                            <div>Contact: @d["CONTACT"] | Phone: @d["PHONE"] | Email: @d["EMAIL"] | Website: @d["WEBSITE"]</div>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <table>
+                <tr>
+                    <td colspan="4">
+                        <div class="title-name">Test Certificate</div>
+                    </td>
+                </tr>
+
+                @*@if (Model.id == "1" && @Model.HDsData != null)
+        {
+            TCGrpNo = @Model.HDsData.Rows[0].ToString();
+
+            <tr>
+                <td colspan="2" style="text-align:left"><strong>Ref. No.:</strong> @Model.HDsData.Rows[0]["Result"]</td>
+                <td colspan="2" style="text-align:center">@Model.GlbtabelData.Rows[0]["RecordDate"]</td>
+            </tr>
+        }
+        else
+        {*@
+                @for (int j = 0; j < Model.HDsData.Rows.Count; j++)
+                {
+                    if (i == j)
+                    {
+                        TCcount = Convert.ToString(Model.HDsData.Rows[j]["QTY"]);
+                        @if (Model.id == "1")
+                            {
+                                TCserialno = Convert.ToString(Model.HDsData.Rows[j]["QR_NO"]);
+                            }
+                            <tr>
+                                <td colspan="2" style="text-align:left"><strong>Ref. No.:</strong> <strong> @Model.HDsData.Rows[j]["Result"]</strong>   </td>
+                                <td colspan="2" style="text-align: center"><strong>@Model.HDsData.Rows[j]["INV_DT"]</strong></td>
+                                @*<td colspan="2" style="text-align:center">@Model.GlbtabelData.Rows[0]["RecordDate"]</td>*@
+                            </tr>
+                            break;
+                        }
+                    }
+                    @*}*@
+
+                    @foreach (System.Data.DataColumn col in Model.TableData.Columns)
+                    {
+                        if (col.ColumnName == "FILTER SIZE")
+                        {
+                            srNo++;
+                            if (Model.id == "1")
+                            {
+                                <tr>
+                                    <td style="text-align:right;"><strong>@srNo</strong></td>
+                                    <td class="colcss"><strong>QTY</strong></td>
+                                    @*@<td class="colvaulecss">@Model.GrpCountData.Rows[0][0] Nos.</td>*@
+
+                                    <td class="colvaulecss"><strong>: @TCcount Nos.</strong></td>
+                                </tr>
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td style="text-align:right;"><strong>@srNo</strong></td>
+                                    <td class="colcss"><strong>QTY</strong></td>
+                                    <td class="colvaulecss"><strong>: 1 No.</strong></td>
+                                </tr>
+                            }
+
+                            // ✅ now also print FILTER SIZE value
+                            srNo++;
+                            <tr>
+                                <td style="text-align:right;"><strong>@srNo</strong></td>
+                                <td class="colcss"><strong>@col.ColumnName</strong></td>
+                                <td class="colvaulecss"><strong>: @row[col]</strong></td>
+                            </tr>
+                        }
+                        else
+                        {
+                            srNo++;
+                            <tr>
+                                <td style="text-align:right;"><strong>@srNo</strong></td>
+                                <td class="colcss"><strong>@col.ColumnName</strong></td>
+                                <td class="colvaulecss"><strong>: @row[col]</strong></td>
+                            </tr>
+                        }
+                    }
+
+
+                    @if (Model.id == "1")
+                    {
+                        srNo++;
+                        <tr>
+                            <td style="text-align:right;"><strong>@srNo</strong></td>
+                            <td class="colcss"><strong>Sr No</strong></td>
+                            <td class="colvaulecss"><strong>: @TCserialno</strong></td>
+                        </tr>
+                    }
+                </table>
+
+            <br />
+            <div style="margin-left:25px"><strong>FOR FINE AIRSYS</strong></div>
+            <br><br>
+            <div style="margin-left:25px"><strong>AUTHORISED SIGNATORY</strong></div>
+        </div>
+    }
+
+
+</body>
+</html>

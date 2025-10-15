@@ -1,0 +1,7 @@
+C:\MIS Services\sapreports\sapreports\sapreports\obj\Debug\net7.0\sapreports.csproj.AssemblyReference.cache
+C:\MIS Services\sapreports\sapreports\sapreports\obj\Debug\net7.0\sapreports.GeneratedMSBuildEditorConfig.editorconfig
+C:\MIS Services\sapreports\sapreports\sapreports\obj\Debug\net7.0\sapreports.AssemblyInfoInputs.cache
+C:\MIS Services\sapreports\sapreports\sapreports\obj\Debug\net7.0\sapreports.AssemblyInfo.cs
+C:\MIS Services\sapreports\sapreports\sapreports\obj\Debug\net7.0\sapreports.csproj.CoreCompileInputs.cache
+C:\MIS Services\sapreports\sapreports\sapreports\obj\Debug\net7.0\sapreports.MvcApplicationPartsAssemblyInfo.cs
+C:\MIS Services\sapreports\sapreports\sapreports\obj\Debug\net7.0\sapreports.MvcApplicationPartsAssemblyInfo.cache

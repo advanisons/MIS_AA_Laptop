@@ -1,0 +1,44 @@
+﻿<Properties StartupConfiguration="{8FFCD138-075C-4D7B-8422-020E916E99B3}|profile">
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.applications PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/applications/applications/checkduplicate.cs" relfile="applications/checkduplicate.cs" line="66" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/applications/applications/Controllers/RoleController.cs" relfile="applications/Controllers/RoleController.cs" line="418" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/applications/applications/Controllers/MenuController.cs" relfile="applications/Controllers/MenuController.cs" line="507" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/applications/applications/Controllers/MenuController.cs" relfile="applications/Controllers/MenuController.cs" line="585" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workbench ActiveDocument="applications/appsettings.json">
+    <Files>
+      <File FileName="applications/Controllers/RoleController.cs" />
+      <File FileName="applications/Model/mRole.cs" />
+      <File FileName="applications/Controllers/MenuController.cs" />
+      <File FileName="applications/Controllers/UserController.cs" />
+      <File FileName="applications/appsettings.json" Line="20" Column="48" />
+      <File FileName="applications/Param/pRole.cs" />
+      <File FileName="applications/Program.cs" />
+      <File FileName="applications/Controllers/DefaultSettingController.cs" />
+      <File FileName="applications/Startup.cs" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="applications" expanded="True">
+            <Node name="applications" expanded="True">
+              <Node name="Dependencies" expanded="True">
+                <Node name="FrameworkReferences" expanded="True" />
+                <Node name="PackageDependencies" expanded="True" />
+              </Node>
+              <Node name="Controllers" expanded="True" />
+              <Node name="Param" expanded="True" />
+              <Node name="appsettings.json" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>

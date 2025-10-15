@@ -1,0 +1,663 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "spapi",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/ImageUpload/UpdateImage": {
+      "post": {
+        "tags": [
+          "ImageUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/KYCBank/AadharImgUpdate": {
+      "post": {
+        "tags": [
+          "KYCBank"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/KYCBank/PanImgUpdate": {
+      "post": {
+        "tags": [
+          "KYCBank"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/KYCBank/Aadharupdate": {
+      "post": {
+        "tags": [
+          "KYCBank"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/KYCBank/PanNoupdate": {
+      "post": {
+        "tags": [
+          "KYCBank"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/KYCBank/BankDetailUpdate": {
+      "post": {
+        "tags": [
+          "KYCBank"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBankDetail"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBankDetail"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBankDetail"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PDIUpload/PDIUploadPDI": {
+      "post": {
+        "tags": [
+          "PDIUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PDIUpload/PDIUpdateTC": {
+      "post": {
+        "tags": [
+          "PDIUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PDIUpload/PDIUpdateTC1": {
+      "post": {
+        "tags": [
+          "PDIUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PDIUpload/PDIUpdateTC2": {
+      "post": {
+        "tags": [
+          "PDIUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PDIUpload/PDIUpdateTC3": {
+      "post": {
+        "tags": [
+          "PDIUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PDIUpload/PDIUpdateTC4": {
+      "post": {
+        "tags": [
+          "PDIUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PDIUpload/PDIUpdateTC5": {
+      "post": {
+        "tags": [
+          "PDIUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PDIUpload/PDIUpdateTC6": {
+      "post": {
+        "tags": [
+          "PDIUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechActivity/Activity": {
+      "post": {
+        "tags": [
+          "RptechActivity"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechActivity/GetActivity": {
+      "post": {
+        "tags": [
+          "RptechActivity"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvity"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvity"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvity"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechActivity/ActivityTree": {
+      "post": {
+        "tags": [
+          "RptechActivity"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvity"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvity"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvity"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechActivity/ActivityUpadtestaus": {
+      "post": {
+        "tags": [
+          "RptechActivity"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvityStatus"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvityStatus"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pActvityStatus"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechActivity/ActivityDelete": {
+      "post": {
+        "tags": [
+          "RptechActivity"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteActivity"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteActivity"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteActivity"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechActivity/NewchildRequest": {
+      "post": {
+        "tags": [
+          "RptechActivity"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechBTPrice/BTPriceUpload": {
+      "post": {
+        "tags": [
+          "RptechBTPrice"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechBTPrice/GetBTPrice": {
+      "post": {
+        "tags": [
+          "RptechBTPrice"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBTPrice"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBTPrice"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBTPrice"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechBTPrice/DeleteBTPrice": {
+      "post": {
+        "tags": [
+          "RptechBTPrice"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteBTPrice"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteBTPrice"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteBTPrice"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RptechBTPrice/UpdateStatusBTPrice": {
+      "post": {
+        "tags": [
+          "RptechBTPrice"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pupdatestatusBTPrice"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pupdatestatusBTPrice"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pupdatestatusBTPrice"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ServerImage/ServerImageUpdate": {
+      "post": {
+        "tags": [
+          "ServerImage"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "pActvity": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "locationid": {
+            "type": "string",
+            "nullable": true
+          },
+          "statusid": {
+            "type": "string",
+            "nullable": true
+          },
+          "recordid": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromdate": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pActvityStatus": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "statusid": {
+            "type": "string",
+            "nullable": true
+          },
+          "reqid": {
+            "type": "string",
+            "nullable": true
+          },
+          "statususerid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pBTPrice": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromdate": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "id3": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pBankDetail": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "ifsccode": {
+            "type": "string",
+            "nullable": true
+          },
+          "bankname": {
+            "type": "string",
+            "nullable": true
+          },
+          "branch": {
+            "type": "string",
+            "nullable": true
+          },
+          "accno": {
+            "type": "string",
+            "nullable": true
+          },
+          "accid": {
+            "type": "string",
+            "nullable": true
+          },
+          "bankacctname": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pDeleteActivity": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "reqid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pDeleteBTPrice": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pupdatestatusBTPrice": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "refdt": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "statusid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

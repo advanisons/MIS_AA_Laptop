@@ -1,0 +1,7 @@
+D:\Sejal\Brick Code\3\brick_services\QRBarcode\obj\Debug\net7.0\QRBarcode.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sejal\Brick Code\3\brick_services\QRBarcode\obj\Debug\net7.0\QRBarcode.AssemblyInfoInputs.cache
+D:\Sejal\Brick Code\3\brick_services\QRBarcode\obj\Debug\net7.0\QRBarcode.AssemblyInfo.cs
+D:\Sejal\Brick Code\3\brick_services\QRBarcode\obj\Debug\net7.0\QRBarcode.csproj.CoreCompileInputs.cache
+D:\Sejal\Brick Code\3\brick_services\QRBarcode\obj\Debug\net7.0\QRBarcode.MvcApplicationPartsAssemblyInfo.cache
+D:\Sejal\Brick Code\3\brick_services\QRBarcode\obj\Debug\net7.0\QRBarcode.RazorAssemblyInfo.cache
+D:\Sejal\Brick Code\3\brick_services\QRBarcode\obj\Debug\net7.0\QRBarcode.RazorAssemblyInfo.cs

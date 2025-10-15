@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MISV2\\MIS Services\\missapreports\\missapreports\\missapreports\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A6B7341-5684-50AE-FEE2-474351C121EC}|missapreports.csproj|c:\\misv2\\mis services\\missapreports\\missapreports\\missapreports\\service\\rptechoauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A6B7341-5684-50AE-FEE2-474351C121EC}|missapreports.csproj|solutionrelative:service\\rptechoauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A6B7341-5684-50AE-FEE2-474351C121EC}|missapreports.csproj|c:\\misv2\\mis services\\missapreports\\missapreports\\missapreports\\model\\authtoken\\mhpoauthtokenresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A6B7341-5684-50AE-FEE2-474351C121EC}|missapreports.csproj|solutionrelative:model\\authtoken\\mhpoauthtokenresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "mHpOAuthTokenResponse.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\missapreports\\missapreports\\missapreports\\Model\\AuthToken\\mHpOAuthTokenResponse.cs",
+              "RelativeDocumentMoniker": "Model\\AuthToken\\mHpOAuthTokenResponse.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\missapreports\\missapreports\\missapreports\\Model\\AuthToken\\mHpOAuthTokenResponse.cs",
+              "RelativeToolTip": "Model\\AuthToken\\mHpOAuthTokenResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T08:50:32.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RPTechOAuthService.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\missapreports\\missapreports\\missapreports\\Service\\RPTechOAuthService.cs",
+              "RelativeDocumentMoniker": "Service\\RPTechOAuthService.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\missapreports\\missapreports\\missapreports\\Service\\RPTechOAuthService.cs",
+              "RelativeToolTip": "Service\\RPTechOAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T08:46:38.227Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

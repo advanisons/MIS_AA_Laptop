@@ -1,0 +1,380 @@
+﻿@page
+@model QRBarcode.Pages.PO.SynergyPOModel
+@{
+    ViewData["Title"] = "PO";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- Include JsBarcode library -->
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        button.print-button {
+            width: 40px;
+            height: 50px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            margin-left: 50%;
+        }
+
+            span.print-icon, span.print-icon::before, span.print-icon::after, button.print-button:hover .print-icon::after {
+                border: solid 3px black;
+            }
+
+                span.print-icon::after {
+                    border-width: 2px;
+                }
+
+        span.print-icon {
+            position: relative;
+            display: inline-block;
+            padding: 0;
+            margin-top: 20%;
+            width: 60%;
+            height: 35%;
+            background: #fff;
+            border-radius: 20% 20% 0 0;
+        }
+
+            span.print-icon::before {
+                content: " ";
+                position: absolute;
+                bottom: 100%;
+                left: 12%;
+                right: 12%;
+                height: 110%;
+                transition: height .2s .15s;
+            }
+
+            span.print-icon::after {
+                content: " ";
+                position: absolute;
+                top: 55%;
+                left: 12%;
+                right: 12%;
+                height: 0%;
+                background: #fff;
+                background-repeat: no-repeat;
+                background-size: 70% 90%;
+                background-position: center;
+                background-image: linear-gradient( to top, #fff 0, #fff 14%, #333 14%, #333 28%, #fff 28%, #fff 42%, #333 42%, #333 56%, #fff 56%, #fff 70%, #333 70%, #333 84%, #fff 84%, #fff 100% );
+                transition: height .2s, border-width 0s .2s, width 0s .2s;
+            }
+
+        button.print-button:hover {
+            cursor: pointer;
+        }
+
+            button.print-button:hover .print-icon::before {
+                height: 0px;
+                transition: height .2s;
+            }
+
+            button.print-button:hover .print-icon::after {
+                height: 120%;
+                transition: height .2s .15s, border-width 0s .16s;
+            }
+
+
+        .hide-button {
+            display: none;
+        }
+
+        svg {
+            width: 200px; /* Control the overall width of the barcode */
+            /* You can adjust the width as per your requirement */
+        }
+
+        body,
+        p,
+        a,
+        span,
+        td {
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            margin-left: 2em;
+            margin-right: 2em;
+        }
+
+        .page {
+            height: 947px;
+            padding-top: 5px;
+            page-break-before: avoid;
+            font-family: Arial, Helvetica, sans-serif;
+            position: relative;
+            border-bottom: 1px solid #000;
+        }
+
+        hr {
+            border-color: #000;
+            border-style: solid;
+            border-width: 1px 0 0;
+            clear: both;
+            margin: 0;
+            height: 0;
+        }
+
+        table {
+            /* border-collapse: collapse; */
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        td,
+        th {
+            border: 1px solid black;
+            text-align: left;
+        }
+
+        .header-table td,
+        .footer-table td {
+            border: #000;
+            padding: 3px;
+        }
+
+        .title {
+            text-align: center;
+            font-weight: 900;
+            font-size: 15px;
+            color: #000;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .tdhide {
+            border: none;
+            border-color: white;
+        }
+
+        table,
+        th,
+        td {
+            border: none;
+        }
+
+        .qr-wrapper {
+            position: relative;
+            display: inline-block;
+            background-color: white;
+            padding: 5px;
+        }
+
+            .qr-wrapper::after {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                z-index: 2;
+            }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+</head>
+<body>
+
+    <div style="text-align: justify;margin:5%">
+        <button class="print-button" onclick="window.print()">
+            <span class="print-icon"></span>
+        </button>
+    </div>
+
+    <div class="row" style="align-items:baseline">
+        <div class="col-md-6"><p style="border:double;text-align:center" class="col-md-3">Logo Here</p></div>
+        <div class="col-md-6" style="text-align:left;">
+            <h5 style="text-align:center;">Purchase Order</h5>
+
+            <div class="row">
+                <div class="col-md-6" style="text-align:right;align-items:left">
+                    Date
+                </div>
+                <div class="col-md-6" style="text-align:left;align-items:left">
+                    Date
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6" style="text-align:right;align-items:left">
+                    P.O
+                </div>
+                <div class="col-md-6" style="text-align:left;align-items:left">
+                    P.O
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6" style="text-align:right;align-items:left">
+                    Project name
+                </div>
+                <div class="col-md-6" style="text-align:left;align-items:left">
+                    Project name
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="company-name">
+        <h5 style="background-color:grey; height:contain; text-align:center;color:white" class="col-sm-2">
+            @* <b>Invoice To</b> *@
+            Invoice To
+        </h5>
+        @if (Model.glbtransdata != null && Model.glbtransdata.Rows.Count > 0)
+        {
+            var d = Model.glbtransdata.Rows[0];
+            <div><b>@d["PRINT_NAME"]</b></div>
+        }
+    </div>
+
+
+    <div class="company-address">
+        @if (Model.glbtransdata != null && Model.glbtransdata.Rows.Count > 0)
+        {
+            var d = Model.glbtransdata.Rows[0];
+            <div>@d["ADDRESS"], @d["CITY"] - @d["ZIP"]</div>
+            <div>Contact: @d["CONTACT"] | Phone: @d["PHONE"] | Email: @d["EMAIL"] | Website: @d["WEBSITE"]</div>
+        }
+    </div>
+
+    <div class="row">
+
+        <hr style=" color:black" />
+
+        <div class="col-md-6">
+            <p class="label">
+            <p style="background-color:grey; height:contain;text-align:center; color:white" class="col-md-3">
+                <b>Supplier</b>
+            </p>
+            This is Supplier1
+            </p>
+        </div>
+
+        <div class="col-md-6">
+            @foreach (var row1 in Model.POHRows)
+            {
+                <p class="label">
+                <p style="background-color:grey; text-align:center;height:contain; color:white">
+                    <b>Delivery Place</b>
+                </p>
+                @row1.delplace
+                </p>
+            }
+        </div>
+    </div>
+
+    <br />
+    <hr />
+    <br />
+
+    <div class="label" style="text-align:center;">
+        @foreach (var row1 in Model.POHRows)
+        {
+            if (@row1.status.ToString().ToLower().Equals("pending"))
+            {
+                <h5 style="color:red"> @row1.msg</h5>
+                <br />
+                break;
+            }
+        }
+        <table style="width: 100%;border-collapse: collapse; font-size:80%">
+            <!-- Left side: the data -->
+            <tr style="background-color:grey; height:2%;color:white">
+                <th>Product Name</th>
+                <th>Rate</th>
+                <th>Tax</th>
+                <th>Discount Amount</th>
+                <th>PUOM</th>
+                <th>Amount</th>
+                <th>Purchase Price</th>
+                <th>Delivery Date</th>
+                <th>Net</th>
+            </tr>
+            @foreach (var row in Model.POFRows)
+            {
+                <tr style="padding:2%; font-size:70%">
+                    <td>@row.prodname</td>
+                    <td>@row.prdamtper</td>
+                    <td>@row.taxtype</td>
+                    <td>@row.discamt</td>
+                    <td>@row.puom</td>
+                    <td>@row.prdamt</td>
+                    <td>@row.purprice</td>
+                    <td>@row.del_date</td>
+                    <td>@row.cc_total</td>
+                </tr>
+            }
+        </table>
+        <br />
+        <hr style=" color:black" />
+    </div>
+
+
+    <div class="row" style="text-align:left;">
+        <div class="col-md-6">
+
+            <br /><br />
+            @foreach (var row1 in Model.POHRows)
+            {
+                <p class="label">
+                <p>
+                    Remark- @row1.remark <br />
+                    Payment Terms : @row1.paytm
+                    <hr />
+                </p>
+                <p>
+                    Terms : @row1.terms
+                </p>
+                </p>
+            }
+        </div>
+    </div>
+
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <div class="row">
+        @foreach (var row1 in Model.POHRows)
+        {
+            <div class="row" style="text-align:center;">
+                <div class="col-md-3">
+                    Created By-@row1.username
+                </div>
+                <div class="col-md-3">
+                    Status- @row1.status
+                </div>
+                <div class="col-md-3">
+                    Auth. By-@row1.Aut_User
+                </div>
+            </div>
+        }
+    </div>
+    </div>
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>window.onload = function () {
+        document.querySelectorAll('.qrcode').forEach(function (el) {
+            const text = el.getAttribute('data-qrtext');
+            new QRCode(el, {
+                text: text,
+                width: 75,
+                height: 75
+            });
+        });
+    };</script>
+</html>
+

@@ -1,0 +1,186 @@
+﻿@page
+@model QRBarcode.Pages.JobCartPrintModel
+
+@{
+    Layout = null;
+    int i = 0;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta charset="utf-8" />
+    <title>Brick</title>
+    <style>
+        body {
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        margin: 25px;
+        }
+
+    
+.print-icon-container {
+    position: absolute;
+    top: 7px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+}
+
+.print-icon-container i {
+    font-size: 24px;
+    color: #286b64;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10%;
+/*    background-color: #f0f8ff;*/
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.print-icon-container i:hover {
+    background-color: #d6eaf8;
+    transform: scale(1.1);
+}
+
+
+        .title {
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        
+        }
+
+        table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        }
+
+        table, th, td {
+        border: 1px solid #333;
+        }
+
+        th, td {
+        padding: 6px;
+        text-align: left;
+        }
+
+/*        th {
+        background-color: #f4f4f4;
+        }*/
+
+        tfoot td {
+        font-weight: bold;
+        }
+
+
+    </style>
+    <style>
+        /* Hide print icon when printing */
+    @@media print {
+    .no-print {
+        display: none !important;
+    }
+}
+       
+      
+    </style>
+
+</head>
+<body>
+
+   <div class="print-icon-container no-print">
+    <i class="fa fa-print" onclick="window.print()"></i>
+</div>
+    <br />
+    <div class="title">@Model.JobCardHeaderRows[0].Locationname - JobCard</div>
+
+        <table>
+            @if (Model.JobCardHeaderRows != null && Model.JobCardHeaderRows.Count > 0)
+            {
+                <thead>
+                    <tr>
+                        <th>Job No <br />@Model.JobCardHeaderRows[0].JobNo</th>
+
+                        <th>Po No  <br />@Model.JobCardHeaderRows[0].PoNo</th>
+                        <th>Party  <br />@Model.JobCardHeaderRows[0].Party </th>
+                        <th>Drawing No. <br />@Model.JobCardHeaderRows[0].DrawingNo</th>
+                        <th>Delivery Date  <br />@Model.JobCardHeaderRows[0].DeliveryDate</th>
+
+                    </tr>
+                </thead>
+
+
+
+                <thead>
+                    <tr>
+                        <th>Date  <br />@Model.JobCardHeaderRows[0].Date </th>
+                        <th>Po Date.  <br /> @Model.JobCardHeaderRows[0].PoDate</th>
+                        <th>Vendor  <br />@Model.JobCardHeaderRows[0].Vendor </th>
+                        <th>Drawing Approval Date  <br />@Model.JobCardHeaderRows[0].DrawingApprovalDate</th>
+                        <th>
+                            <span>Status :</span>
+                            <span style="margin-left: 20px;">Payment Received :</span>
+                        </th>
+
+                        @* <th></th> *@
+                    </tr>
+                </thead>
+
+            }
+        </table>
+        <table>
+        <thead>
+            <tr>
+                <th style="width:10px">S.No</th>
+                    @*<th>Part No.</th>*@
+                    <th>Product |Part No.</th>
+                    <th>Micron</th>
+                    <th>Size</th>
+                    <th>Moc</th>
+                    <th>Type</th>
+                    <th>Temp</th>
+                    <th>Capacity</th>
+                    <th>Rod</th>
+                    <th>Grade</th>
+
+                    <th>Qty</th>
+                    <th>QrNo</th>
+                    @*<th>Remark</th>*@
+                </tr>
+        </thead>
+        <tbody>
+                @foreach (var row in Model.JobCardRows) 
+            { 
+               <tr> 
+                    <td>@(++i)</td> 
+                         @*<td>@row.col_4</td>*@ 
+                     <td>@row.col_1 <br />@row.col_4 </td> 
+                       <td>@row.col_19</td> 
+                       <td>@row.col_2</td>
+                       <td>@row.moc</td>
+                        <td>@row.type</td>
+                        <td>@row.opt</td>
+                         <td>@row.col_3</td> 
+                       <td>@row.col_20</td> 
+                      <td>@row.grade</td> 
+                         <td>@row.qty</td> 
+                        <td>@row.qrno</td> 
+                       @*<td>@row.prddesp</td>*@ 
+                    </tr>
+             }
+        </tbody>
+        </table>
+        <tfoot>
+            @* <tr> *@
+            @*     <td colspan="4" style="text-align: right;">Total</td> *@
+            @*     <td>@Model.TotalQty</td> *@
+            @* </tr> *@
+        </tfoot>
+     
+    </table>
+
+
+    </body>
+    </html>

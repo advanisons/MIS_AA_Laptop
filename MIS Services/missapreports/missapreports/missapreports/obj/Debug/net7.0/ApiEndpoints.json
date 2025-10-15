@@ -1,0 +1,250 @@
+[
+  {
+    "ContainingType": "missapreports.Controllers.AgingLPDController",
+    "Method": "GetVenderAgeingLPD",
+    "RelativePath": "api/AgingLPD/VenderAgeingLPD",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ad",
+        "Type": "missapreports.Param.Sap.pAgeingData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "missapreports.Controllers.BranchAgingController",
+    "Method": "GetAgeing",
+    "RelativePath": "api/BranchAging/Ageing",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ad",
+        "Type": "missapreports.Param.Sap.pAgeingData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "missapreports.Controllers.BranPlantController",
+    "Method": "GetPlantBrand",
+    "RelativePath": "api/BranPlant/GetPlantBrand",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "missapreports.Controllers.BranPlantController",
+    "Method": "GetRoll",
+    "RelativePath": "api/BranPlant/GetRoll",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pb",
+        "Type": "missapreports.Param.Sap.pPlantBrand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "sapreports.Controllers.BTPriceUploadController",
+    "Method": "BTPriceUpload",
+    "RelativePath": "api/BTPriceUpload/BTPriceUpload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "sapreports.Controllers.BTPriceUploadController",
+    "Method": "DeleteBTPrice",
+    "RelativePath": "api/BTPriceUpload/DeleteBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "rptech.Param.pDeleteBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "sapreports.Controllers.BTPriceUploadController",
+    "Method": "GetBTPrice",
+    "RelativePath": "api/BTPriceUpload/GetBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_grd",
+        "Type": "rptech.Param.pBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "sapreports.Controllers.BTPriceUploadController",
+    "Method": "UpdateStatusBTPrice",
+    "RelativePath": "api/BTPriceUpload/UpdateStatusBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "rptech.Param.pupdatestatusBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "hp.Controllers.ProgramCodeController",
+    "Method": "HPprogramcode",
+    "RelativePath": "api/ProgramCode/HPprogramcode",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "missapreports.Controllers.SalesController",
+    "Method": "GetPlantBrand",
+    "RelativePath": "api/Sales/GetPlantBrand",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pb",
+        "Type": "missapreports.Param.Sap.pPlantBrand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "missapreports.Controllers.SalesController",
+    "Method": "GetSalesData",
+    "RelativePath": "api/Sales/GetSalesData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_sd",
+        "Type": "missapreports.Param.Sap.pSalesData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "missapreports.Controllers.StockController",
+    "Method": "GetStockDetail",
+    "RelativePath": "api/Stock/StockDetail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_s",
+        "Type": "missapreports.Param.Sap.pStock",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "missapreports.Controllers.TransitController",
+    "Method": "GetTransit",
+    "RelativePath": "api/Transit/Transit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_td",
+        "Type": "missapreports.Param.Sap.pTransitData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "sapreports.Controllers.VenderAgingController",
+    "Method": "GetPlantBrand",
+    "RelativePath": "api/VenderAging/GetPlantBrand",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pb",
+        "Type": "missapreports.Param.Sap.pPlantBrand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "sapreports.Controllers.VenderAgingController",
+    "Method": "GetMessagePrint",
+    "RelativePath": "api/VenderAging/MessagePrint",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ad",
+        "Type": "missapreports.Param.Sap.pTestMessagePrint",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "sapreports.Controllers.VenderAgingController",
+    "Method": "GetVenderAgeing",
+    "RelativePath": "api/VenderAging/VenderAgeing",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ad",
+        "Type": "missapreports.Param.Sap.pAgeingData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

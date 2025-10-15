@@ -1,0 +1,51 @@
+﻿<Properties StartupConfiguration="{54B04CE6-B20F-47EB-B1A6-975200202B83}|profile">
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.masters PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="336" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="411" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="434" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="615" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="1017" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="920" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="398" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="680" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workbench ActiveDocument="masters/Controllers/ProductController.cs">
+    <Files>
+      <File FileName="masters/Properties/launchSettings.json" />
+      <File FileName="masters/Controllers/AccountController.cs" />
+      <File FileName="masters/Controllers/GradeController.cs" />
+      <File FileName="masters/Param/pAccount.cs" />
+      <File FileName="masters/Model/mAccount.cs" />
+      <File FileName="masters/Controllers/SubRecordGroupController.cs" />
+      <File FileName="masters/Controllers/ProductController.cs" Line="855" Column="1" />
+      <File FileName="masters/Param/pProduct.cs" />
+      <File FileName="masters/Model/mProduct.cs" />
+      <File FileName="masters/Controllers/LocationController.cs" Line="382" Column="1" />
+      <File FileName="masters/Param/pState.cs" />
+      <File FileName="masters/Model/mState.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="masters" expanded="True">
+            <Node name="masters" expanded="True">
+              <Node name="Dependencies" expanded="True" />
+              <Node name="Controllers" expanded="True">
+                <Node name="ProductController.cs" selected="True" />
+              </Node>
+              <Node name="Model" expanded="True" />
+              <Node name="Param" expanded="True" />
+              <Node name="Properties" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

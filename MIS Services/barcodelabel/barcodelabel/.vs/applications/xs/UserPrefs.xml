@@ -1,0 +1,41 @@
+﻿<Properties StartupConfiguration="{8FFCD138-075C-4D7B-8422-020E916E99B3}|profile">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/applications/applications/checkduplicate.cs" relfile="applications/checkduplicate.cs" line="66" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/applications/applications/Controllers/RoleController.cs" relfile="applications/Controllers/RoleController.cs" line="143" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/applications/applications/Controllers/RoleController.cs" relfile="applications/Controllers/RoleController.cs" line="364" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.applications PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="applications/checkduplicate.cs">
+    <Files>
+      <File FileName="applications/Startup.cs" />
+      <File FileName="applications/Controllers/RoleController.cs" Line="364" Column="1" />
+      <File FileName="applications/Param/pRole.cs" Line="33" Column="29" />
+      <File FileName="applications/Param/pDefaultSetting.cs" />
+      <File FileName="applications/checkduplicate.cs" Line="7" Column="5" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="applications" expanded="True">
+            <Node name="applications" expanded="True">
+              <Node name="Dependencies" expanded="True">
+                <Node name="AssemblyDependencies" expanded="True" />
+                <Node name="PackageDependencies" expanded="True" />
+              </Node>
+              <Node name="Controllers" expanded="True" />
+              <Node name="Model" expanded="True" />
+              <Node name="Param" expanded="True" />
+              <Node name="Properties" expanded="True" />
+              <Node name="checkduplicate.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MultiItemStartupConfigurations />
+</Properties>

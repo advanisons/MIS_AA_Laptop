@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|fileupload\\fileupload.csproj|c:\\misv2\\mis services\\fileupload\\fileupload\\fileupload\\controllers\\serverimagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|fileupload\\fileupload.csproj|solutionrelative:fileupload\\controllers\\serverimagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|fileupload\\fileupload.csproj|c:\\misv2\\mis services\\fileupload\\fileupload\\fileupload\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|fileupload\\fileupload.csproj|solutionrelative:fileupload\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|fileupload\\fileupload.csproj|c:\\misv2\\mis services\\fileupload\\fileupload\\fileupload\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|fileupload\\fileupload.csproj|solutionrelative:fileupload\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|fileupload\\fileupload.csproj|c:\\misv2\\mis services\\fileupload\\fileupload\\fileupload\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|fileupload\\fileupload.csproj|solutionrelative:fileupload\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\fileupload\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "fileupload\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\fileupload\\Properties\\launchSettings.json",
+              "RelativeToolTip": "fileupload\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T08:08:38.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServerImageController.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\fileupload\\Controllers\\ServerImageController.cs",
+              "RelativeDocumentMoniker": "fileupload\\Controllers\\ServerImageController.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\fileupload\\Controllers\\ServerImageController.cs",
+              "RelativeToolTip": "fileupload\\Controllers\\ServerImageController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T08:05:16.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\fileupload\\Startup.cs",
+              "RelativeDocumentMoniker": "fileupload\\Startup.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\fileupload\\Startup.cs",
+              "RelativeToolTip": "fileupload\\Startup.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:30:48.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\fileupload\\appsettings.json",
+              "RelativeDocumentMoniker": "fileupload\\appsettings.json",
+              "ToolTip": "C:\\MISV2\\MIS Services\\fileupload\\fileupload\\fileupload\\appsettings.json",
+              "RelativeToolTip": "fileupload\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-28T11:30:18.502Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

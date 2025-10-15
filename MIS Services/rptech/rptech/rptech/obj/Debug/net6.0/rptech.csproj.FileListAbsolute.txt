@@ -1,0 +1,90 @@
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.csproj.AssemblyReference.cache
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.GeneratedMSBuildEditorConfig.editorconfig
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.AssemblyInfoInputs.cache
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.AssemblyInfo.cs
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.csproj.CoreCompileInputs.cache
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.MvcApplicationPartsAssemblyInfo.cs
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.MvcApplicationPartsAssemblyInfo.cache
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/appsettings.Development.json
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/appsettings.json
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.exe
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.deps.json
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.runtimeconfig.json
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.pdb
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/Microsoft.OpenApi.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/Swashbuckle.AspNetCore.Swagger.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/System.Data.SqlClient.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/win-arm64/native/sni.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/win-x64/native/sni.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/win-x86/native/sni.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/clib.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/dataclass.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/globalservices.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/clib.pdb
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/DataAccessLibrary.pdb
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/globalservices.pdb
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/bin/Debug/net6.0/dataclass.pdb
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets/msbuild.rptech.Microsoft.AspNetCore.StaticWebAssets.props
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets/msbuild.build.rptech.props
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets/msbuild.buildMultiTargeting.rptech.props
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets/msbuild.buildTransitive.rptech.props
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets.pack.json
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets.build.json
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets.development.json
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/scopedcss/bundle/rptech.styles.css
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.csproj.CopyComplete
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/refint/rptech.dll
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.pdb
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.genruntimeconfig.cache
+C:/sejal/New Angular Patch/ygfyfgy/brick_services/rptech/rptech/obj/Debug/net6.0/ref/rptech.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/appsettings.Development.json
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/appsettings.json
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/rptech
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.deps.json
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.runtimeconfig.json
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/rptech.pdb
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/Microsoft.OpenApi.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/win-arm64/native/sni.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/win-x64/native/sni.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/win-x86/native/sni.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/clib.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/dataclass.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/globalservices.dll
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/clib.pdb
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/DataAccessLibrary.pdb
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/globalservices.pdb
+/Users/dj/Api/brick_services/rptech/rptech/bin/Debug/net6.0/dataclass.pdb
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.csproj.AssemblyReference.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.AssemblyInfoInputs.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.AssemblyInfo.cs
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.csproj.CoreCompileInputs.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.MvcApplicationPartsAssemblyInfo.cs
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.MvcApplicationPartsAssemblyInfo.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets/msbuild.rptech.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets/msbuild.build.rptech.props
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets/msbuild.buildMultiTargeting.rptech.props
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets/msbuild.buildTransitive.rptech.props
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets.pack.json
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets.build.json
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/staticwebassets.development.json
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/scopedcss/bundle/rptech.styles.css
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.csproj.CopyComplete
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.dll
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/refint/rptech.dll
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.pdb
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/rptech.genruntimeconfig.cache
+/Users/dj/Api/brick_services/rptech/rptech/obj/Debug/net6.0/ref/rptech.dll

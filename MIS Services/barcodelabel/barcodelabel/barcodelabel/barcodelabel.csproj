@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'profile' " />
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Param\" />
+    <None Remove="Model\" />
+    <None Remove="Helper\" />
+    <None Remove="Model\Label\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Model\" />
+    <Folder Include="Helper\" />
+    <Folder Include="Model\Label\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="clib">
+      <HintPath>bin\Debug\net7.0\clib.dll</HintPath>
+    </Reference>
+    <Reference Include="DataAccessLibrary">
+      <HintPath>bin\Debug\net6.0\DataAccessLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="dataclass">
+      <HintPath>..\..\..\rptech\rptech\rptech\bin\Debug\net7.0\dataclass.dll</HintPath>
+    </Reference>
+    <Reference Include="globalservices">
+      <HintPath>..\..\..\rptech\rptech\rptech\bin\Debug\net7.0\globalservices.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Clib.cs" />
+  </ItemGroup>
+</Project>

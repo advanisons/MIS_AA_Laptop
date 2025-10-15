@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MISV2\\MIS Services\\masters\\masters\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\controllers\\usermenurightscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\controllers\\usermenurightscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\controllers\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\controllers\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\param\\pregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\param\\pregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\controllers\\labeltemplatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\controllers\\labeltemplatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\controllers\\printtypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\controllers\\printtypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\controllers\\partytypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\controllers\\partytypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\controllers\\sapmatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\controllers\\sapmatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\param\\ppartytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\param\\ppartytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\param\\plabeltemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\param\\plabeltemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|c:\\misv2\\mis services\\masters\\masters\\masters\\model\\mlabeltemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B04CE6-B20F-47EB-B1A6-975200202B83}|masters\\masters.csproj|solutionrelative:masters\\model\\mlabeltemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserMenuRightsController.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\UserMenuRightsController.cs",
+              "RelativeDocumentMoniker": "masters\\Controllers\\UserMenuRightsController.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\UserMenuRightsController.cs",
+              "RelativeToolTip": "masters\\Controllers\\UserMenuRightsController.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAA1wOkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T08:10:30.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "pRegistration.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Param\\pRegistration.cs",
+              "RelativeDocumentMoniker": "masters\\Param\\pRegistration.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Param\\pRegistration.cs",
+              "RelativeToolTip": "masters\\Param\\pRegistration.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T07:43:10.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\Registration.cs",
+              "RelativeDocumentMoniker": "masters\\Controllers\\Registration.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\Registration.cs",
+              "RelativeToolTip": "masters\\Controllers\\Registration.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAswF0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T07:43:04.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\appsettings.json",
+              "RelativeDocumentMoniker": "masters\\appsettings.json",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\appsettings.json",
+              "RelativeToolTip": "masters\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T09:58:21.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrintTypeController.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\PrintTypeController.cs",
+              "RelativeDocumentMoniker": "masters\\Controllers\\PrintTypeController.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\PrintTypeController.cs",
+              "RelativeToolTip": "masters\\Controllers\\PrintTypeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:35:00.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PartyTypeController.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\PartyTypeController.cs",
+              "RelativeDocumentMoniker": "masters\\Controllers\\PartyTypeController.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\PartyTypeController.cs",
+              "RelativeToolTip": "masters\\Controllers\\PartyTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:34:44.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LabelTemplateController.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\LabelTemplateController.cs",
+              "RelativeDocumentMoniker": "masters\\Controllers\\LabelTemplateController.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\LabelTemplateController.cs",
+              "RelativeToolTip": "masters\\Controllers\\LabelTemplateController.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAYwEAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T11:49:12.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SAPMatController.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\SAPMatController.cs",
+              "RelativeDocumentMoniker": "masters\\Controllers\\SAPMatController.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Controllers\\SAPMatController.cs",
+              "RelativeToolTip": "masters\\Controllers\\SAPMatController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA7wB8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T10:42:47.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "masters\\appsettings.Development.json",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\appsettings.Development.json",
+              "RelativeToolTip": "masters\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-16T10:40:31.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Startup.cs",
+              "RelativeDocumentMoniker": "masters\\Startup.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Startup.cs",
+              "RelativeToolTip": "masters\\Startup.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:07:58.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Program.cs",
+              "RelativeDocumentMoniker": "masters\\Program.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Program.cs",
+              "RelativeToolTip": "masters\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:07:52.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "pPartytype.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Param\\pPartytype.cs",
+              "RelativeDocumentMoniker": "masters\\Param\\pPartytype.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Param\\pPartytype.cs",
+              "RelativeToolTip": "masters\\Param\\pPartytype.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T10:59:44.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "pLabelTemplate.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Param\\pLabelTemplate.cs",
+              "RelativeDocumentMoniker": "masters\\Param\\pLabelTemplate.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Param\\pLabelTemplate.cs",
+              "RelativeToolTip": "masters\\Param\\pLabelTemplate.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAIAxwDAAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T10:59:44.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "mLabelTemplate.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Model\\mLabelTemplate.cs",
+              "RelativeDocumentMoniker": "masters\\Model\\mLabelTemplate.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\masters\\masters\\masters\\Model\\mLabelTemplate.cs",
+              "RelativeToolTip": "masters\\Model\\mLabelTemplate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T10:59:44.744Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

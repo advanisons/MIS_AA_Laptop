@@ -1,0 +1,217 @@
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/appsettings.Development.json
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/appsettings.json
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.staticwebassets.runtime.json
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.exe
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.deps.json
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.runtimeconfig.json
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.pdb
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.GeneratedMSBuildEditorConfig.editorconfig
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.AssemblyInfoInputs.cache
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.AssemblyInfo.cs
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.CoreCompileInputs.cache
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.MvcApplicationPartsAssemblyInfo.cache
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.RazorAssemblyInfo.cache
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.RazorAssemblyInfo.cs
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.QRBarcode.Microsoft.AspNetCore.StaticWebAssets.props
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.build.QRBarcode.props
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.QRBarcode.props
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.QRBarcode.props
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.pack.json
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.build.json
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.development.json
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/bundle/QRBarcode.styles.css
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/projectbundle/QRBarcode.bundle.scp.css
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/refint/QRBarcode.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.pdb
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.genruntimeconfig.cache
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/ref/QRBarcode.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/clib.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/System.Data.SqlClient.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/clib.pdb
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.AssemblyReference.cache
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.CopyComplete
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/Newtonsoft.Json.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/securityhelper.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-arm64/native/sni.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-x64/native/sni.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-x86/native/sni.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/NETCoreBarcode.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/appsettings.Development.json
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/appsettings.json
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.staticwebassets.runtime.json
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.deps.json
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.runtimeconfig.json
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.pdb
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/NETCoreBarcode.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-arm64/native/sni.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-x64/native/sni.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-x86/native/sni.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/clib.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/Newtonsoft.Json.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/clib.pdb
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.AssemblyReference.cache
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.AssemblyInfoInputs.cache
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.AssemblyInfo.cs
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.CoreCompileInputs.cache
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.MvcApplicationPartsAssemblyInfo.cache
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.RazorAssemblyInfo.cache
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.RazorAssemblyInfo.cs
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.QRBarcode.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.build.QRBarcode.props
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.QRBarcode.props
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.QRBarcode.props
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.pack.json
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.build.json
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.development.json
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/bundle/QRBarcode.styles.css
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/projectbundle/QRBarcode.bundle.scp.css
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.CopyComplete
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/refint/QRBarcode.dll
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.pdb
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.genruntimeconfig.cache
+/Users/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/ref/QRBarcode.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/appsettings.Development.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/appsettings.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.staticwebassets.runtime.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.staticwebassets.endpoints.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.exe
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.deps.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.runtimeconfig.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.pdb
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/NETCoreBarcode.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/System.Data.SqlClient.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-arm64/native/sni.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-x64/native/sni.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-x86/native/sni.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/clib.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/Newtonsoft.Json.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/clib.pdb
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.AssemblyReference.cache
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.GeneratedMSBuildEditorConfig.editorconfig
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.AssemblyInfoInputs.cache
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.AssemblyInfo.cs
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.CoreCompileInputs.cache
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.MvcApplicationPartsAssemblyInfo.cache
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.RazorAssemblyInfo.cache
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.RazorAssemblyInfo.cs
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/bundle/QRBarcode.styles.css
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/projectbundle/QRBarcode.bundle.scp.css
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.build.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.development.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.build.endpoints.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.QRBarcode.Microsoft.AspNetCore.StaticWebAssets.props
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.QRBarcode.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.build.QRBarcode.props
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.QRBarcode.props
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.QRBarcode.props
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.pack.json
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.upToDateCheck.txt
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.Up2Date
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/refint/QRBarcode.dll
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.pdb
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.genruntimeconfig.cache
+E:/19-04-2025/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/ref/QRBarcode.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.AssemblyReference.cache
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.GeneratedMSBuildEditorConfig.editorconfig
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.AssemblyInfoInputs.cache
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.AssemblyInfo.cs
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.CoreCompileInputs.cache
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.MvcApplicationPartsAssemblyInfo.cache
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.RazorAssemblyInfo.cache
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.RazorAssemblyInfo.cs
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/refint/QRBarcode.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.pdb
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/appsettings.Development.json
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/appsettings.json
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.staticwebassets.runtime.json
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.exe
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.deps.json
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.runtimeconfig.json
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/QRBarcode.pdb
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/NETCoreBarcode.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/System.Data.SqlClient.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-arm64/native/sni.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-x64/native/sni.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win-x86/native/sni.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/clib.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/Newtonsoft.Json.dll
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/bin/Debug/net7.0/clib.pdb
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.QRBarcode.Microsoft.AspNetCore.StaticWebAssets.props
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.build.QRBarcode.props
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.QRBarcode.props
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.QRBarcode.props
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.pack.json
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.build.json
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/staticwebassets.development.json
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/bundle/QRBarcode.styles.css
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/scopedcss/projectbundle/QRBarcode.bundle.scp.css
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.csproj.CopyComplete
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/QRBarcode.genruntimeconfig.cache
+//192.168.1.105/dj/Api/brick_services/QRBarcode/QRBarcode/obj/Debug/net7.0/ref/QRBarcode.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\appsettings.Development.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\appsettings.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\QRBarcode.staticwebassets.runtime.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\QRBarcode.staticwebassets.endpoints.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\QRBarcode.exe
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\QRBarcode.deps.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\QRBarcode.runtimeconfig.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\QRBarcode.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\QRBarcode.pdb
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\NETCoreBarcode.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\Newtonsoft.Json.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\Clib.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\bin\Debug\net7.0\Clib.pdb
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.csproj.AssemblyReference.cache
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.GeneratedMSBuildEditorConfig.editorconfig
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.AssemblyInfoInputs.cache
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.AssemblyInfo.cs
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.csproj.CoreCompileInputs.cache
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.MvcApplicationPartsAssemblyInfo.cache
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.RazorAssemblyInfo.cache
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.RazorAssemblyInfo.cs
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\scopedcss\bundle\QRBarcode.styles.css
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\scopedcss\projectbundle\QRBarcode.bundle.scp.css
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\staticwebassets.build.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\staticwebassets.development.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.csproj.Up2Date
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\refint\QRBarcode.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.pdb
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\QRBarcode.genruntimeconfig.cache
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Debug\net7.0\ref\QRBarcode.dll

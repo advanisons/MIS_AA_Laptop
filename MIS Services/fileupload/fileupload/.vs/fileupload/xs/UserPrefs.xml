@@ -1,0 +1,63 @@
+﻿<Properties StartupConfiguration="{6D811FF3-81DB-4370-A8FB-C500C3BB8C9F}|profile">
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/ServerImageController.cs" relfile="fileupload/Controllers/ServerImageController.cs" line="26" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/ServerImageController.cs" relfile="fileupload/Controllers/ServerImageController.cs" line="103" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/fileculoadcommanclass.cs" relfile="fileupload/fileculoadcommanclass.cs" line="10" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/ServerImageController.cs" relfile="fileupload/Controllers/ServerImageController.cs" line="116" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/KYCBankController.cs" relfile="fileupload/Controllers/KYCBankController.cs" line="469" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/KYCBankController.cs" relfile="fileupload/Controllers/KYCBankController.cs" line="27" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/KYCBankController.cs" relfile="fileupload/Controllers/KYCBankController.cs" line="254" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/KYCBankController.cs" relfile="fileupload/Controllers/KYCBankController.cs" line="405" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/ImageUploadController.cs" relfile="fileupload/Controllers/ImageUploadController.cs" line="15" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/ImageUploadController.cs" relfile="fileupload/Controllers/ImageUploadController.cs" line="60" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/ImageUploadController.cs" relfile="fileupload/Controllers/ImageUploadController.cs" line="145" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/ImageUploadController.cs" relfile="fileupload/Controllers/ImageUploadController.cs" line="191" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/RptechActivityController.cs" relfile="fileupload/Controllers/RptechActivityController.cs" line="32" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/RptechActivityController.cs" relfile="fileupload/Controllers/RptechActivityController.cs" line="132" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/RptechActivityController.cs" relfile="fileupload/Controllers/RptechActivityController.cs" line="94" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/fileupload/fileupload/Controllers/PDIUploadController.cs" relfile="fileupload/Controllers/PDIUploadController.cs" line="21" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workbench ActiveDocument="fileupload/Controllers/PDIUploadController.cs">
+    <Files>
+      <File FileName="fileupload/Controllers/KYCBankController.cs" />
+      <File FileName="fileupload/Param/pKYCBank.cs" />
+      <File FileName="fileupload/Controllers/ImageUploadController.cs" />
+      <File FileName="fileupload/Controllers/ServerImageController.cs" />
+      <File FileName="fileupload/Controllers/RptechActivityController.cs" />
+      <File FileName="fileupload/Controllers/RptechBTPriceController.cs" />
+      <File FileName="fileupload/Param/pRptechBTPrice.cs" />
+      <File FileName="fileupload/Model/mRptechBTPrice.cs" />
+      <File FileName="fileupload/Program.cs" />
+      <File FileName="fileupload/Properties/launchSettings.json" />
+      <File FileName="fileupload/Startup.cs" />
+      <File FileName="fileupload/fileculoadcommanclass.cs" />
+      <File FileName="fileupload/checkduplicate.cs" />
+      <File FileName="fileupload/Controllers/PDIUploadController.cs" Line="296" Column="25" />
+      <File FileName="fileupload/appsettings.json" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="fileupload" expanded="True">
+            <Node name="fileupload" expanded="True" selected="True">
+              <Node name="Dependencies" expanded="True">
+                <Node name="AssemblyDependencies" expanded="True" />
+              </Node>
+              <Node name="Controllers" expanded="True" />
+              <Node name="Helper" expanded="True" />
+              <Node name="Model" expanded="True" />
+              <Node name="Param" expanded="True" />
+              <Node name="Properties" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.ItemProperties.fileupload PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+</Properties>

@@ -1,0 +1,1392 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "spapi",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/BlueDart/BlueDartToken": {
+      "post": {
+        "tags": [
+          "BlueDart"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBlueDart"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBlueDart"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBlueDart"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/BTPriceUpload/BTPriceUpload": {
+      "post": {
+        "tags": [
+          "BTPriceUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/BTPriceUpload/GetBTPrice": {
+      "post": {
+        "tags": [
+          "BTPriceUpload"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBTPrice"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBTPrice"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBTPrice"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/BTPriceUpload/DeleteBTPrice": {
+      "post": {
+        "tags": [
+          "BTPriceUpload"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteBTPrice"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteBTPrice"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pDeleteBTPrice"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/BTPriceUpload/UpdateStatusBTPrice": {
+      "post": {
+        "tags": [
+          "BTPriceUpload"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pupdatestatusBTPrice"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pupdatestatusBTPrice"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pupdatestatusBTPrice"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/OrderLoading/InsOrderLoading": {
+      "post": {
+        "tags": [
+          "OrderLoading"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Tokan": {
+                    "type": "string"
+                  },
+                  "UserId": {
+                    "type": "string"
+                  },
+                  "Data": {
+                    "type": "string"
+                  },
+                  "ContentType": {
+                    "type": "string"
+                  },
+                  "ContentDisposition": {
+                    "type": "string"
+                  },
+                  "Headers": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "Length": {
+                    "type": "integer",
+                    "format": "int64"
+                  },
+                  "Name": {
+                    "type": "string"
+                  },
+                  "FileName": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Tokan": {
+                  "style": "form"
+                },
+                "UserId": {
+                  "style": "form"
+                },
+                "Data": {
+                  "style": "form"
+                },
+                "ContentType": {
+                  "style": "form"
+                },
+                "ContentDisposition": {
+                  "style": "form"
+                },
+                "Headers": {
+                  "style": "form"
+                },
+                "Length": {
+                  "style": "form"
+                },
+                "Name": {
+                  "style": "form"
+                },
+                "FileName": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/OrderLoading/OrderlodingDetails": {
+      "post": {
+        "tags": [
+          "OrderLoading"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pOrderloding"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pOrderloding"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pOrderloding"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/OrderLoading/SaveAdminOrderLoadingBH": {
+      "post": {
+        "tags": [
+          "OrderLoading"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "OId": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "UserId": {
+                    "type": "string"
+                  },
+                  "Remark": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "Tokan": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "OId": {
+                  "style": "form"
+                },
+                "UserId": {
+                  "style": "form"
+                },
+                "Remark": {
+                  "style": "form"
+                },
+                "status": {
+                  "style": "form"
+                },
+                "Tokan": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/OrderLoading/Orderloding": {
+      "post": {
+        "tags": [
+          "OrderLoading"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/OrderLoading/OrderlodingDetailsBH": {
+      "post": {
+        "tags": [
+          "OrderLoading"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pOrderloding"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pOrderloding"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pOrderloding"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/OrderLoading/SaveAdminOrderLoading": {
+      "post": {
+        "tags": [
+          "OrderLoading"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "ContentType": {
+                    "type": "string"
+                  },
+                  "ContentDisposition": {
+                    "type": "string"
+                  },
+                  "Headers": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "Length": {
+                    "type": "integer",
+                    "format": "int64"
+                  },
+                  "Name": {
+                    "type": "string"
+                  },
+                  "FileName": {
+                    "type": "string"
+                  },
+                  "OId": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "UserId": {
+                    "type": "string"
+                  },
+                  "Remark": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "Tokan": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "ContentType": {
+                  "style": "form"
+                },
+                "ContentDisposition": {
+                  "style": "form"
+                },
+                "Headers": {
+                  "style": "form"
+                },
+                "Length": {
+                  "style": "form"
+                },
+                "Name": {
+                  "style": "form"
+                },
+                "FileName": {
+                  "style": "form"
+                },
+                "OId": {
+                  "style": "form"
+                },
+                "UserId": {
+                  "style": "form"
+                },
+                "Remark": {
+                  "style": "form"
+                },
+                "status": {
+                  "style": "form"
+                },
+                "Tokan": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RebateSlab/GetRebSlabMaster": {
+      "post": {
+        "tags": [
+          "RebateSlab"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateSlab"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateSlab"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateSlab"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RebateSlab/GetRebSlabList": {
+      "post": {
+        "tags": [
+          "RebateSlab"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateSlab"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateSlab"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateSlab"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RebClaimQTY/GetRebClaimQtyList": {
+      "post": {
+        "tags": [
+          "RebClaimQTY"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateClaimQty"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateClaimQty"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebateClaimQty"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RebSchemeMaster/RebSchemeMasterSave": {
+      "post": {
+        "tags": [
+          "RebSchemeMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RebSchemeMaster/GetRebateList": {
+      "post": {
+        "tags": [
+          "RebSchemeMaster"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebList"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebList"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebList"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RebSchemeMaster/RebSchemeMasterUpdate": {
+      "post": {
+        "tags": [
+          "RebSchemeMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RebSKUUpload/RebSKUUpload": {
+      "post": {
+        "tags": [
+          "RebSKUUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/RebSKUUpload/GetRebateSKUList": {
+      "post": {
+        "tags": [
+          "RebSKUUpload"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebSKU"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebSKU"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRebSKU"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/TargetAch/TargetledgerSave": {
+      "post": {
+        "tags": [
+          "TargetAch"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/TargetAch/GetTarVsAch": {
+      "post": {
+        "tags": [
+          "TargetAch"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTarVsAch"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTarVsAch"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTarVsAch"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/TargetAch/TargetReports": {
+      "post": {
+        "tags": [
+          "TargetAch"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/TargetAch/GetTarget": {
+      "post": {
+        "tags": [
+          "TargetAch"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ptarget"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ptarget"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ptarget"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/TargetAch/TargetMonthReports": {
+      "post": {
+        "tags": [
+          "TargetAch"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/TargetAch/TargetQuarterReports": {
+      "post": {
+        "tags": [
+          "TargetAch"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pTargetreport"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/TargetAch/INCUpload": {
+      "post": {
+        "tags": [
+          "TargetAch"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Years/GetMonthsList": {
+      "post": {
+        "tags": [
+          "Years"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pYears"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pYears"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pYears"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "pBTPrice": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromdate": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "id3": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pBlueDart": {
+        "type": "object",
+        "properties": {
+          "loginid": {
+            "type": "string",
+            "nullable": true
+          },
+          "lincnkey": {
+            "type": "string",
+            "nullable": true
+          },
+          "arwayno": {
+            "type": "string",
+            "nullable": true
+          },
+          "mailid": {
+            "type": "string",
+            "nullable": true
+          },
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pDeleteBTPrice": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pOrderloding": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "Subquerytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "dayid": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          },
+          "userid": {
+            "type": "string",
+            "nullable": true
+          },
+          "updatedate": {
+            "type": "string",
+            "nullable": true
+          },
+          "updateuserid": {
+            "type": "string",
+            "nullable": true
+          },
+          "FileDesc": {
+            "type": "string",
+            "nullable": true
+          },
+          "Source": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pRebList": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          },
+          "id3": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "frmdate": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pRebSKU": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          },
+          "id3": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "frmdate": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pRebateClaimQty": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          },
+          "id3": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromdate": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pRebateSlab": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          },
+          "id3": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromdate": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pTarVsAch": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "locationid": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromdate": {
+            "type": "string",
+            "nullable": true
+          },
+          "Todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "Recordid": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "StatusID": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          },
+          "projectid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pTargetreport": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "mgr1": {
+            "type": "string",
+            "nullable": true
+          },
+          "mgr": {
+            "type": "string",
+            "nullable": true
+          },
+          "pgr": {
+            "type": "string",
+            "nullable": true
+          },
+          "year": {
+            "type": "string",
+            "nullable": true
+          },
+          "month": {
+            "type": "string",
+            "nullable": true
+          },
+          "UserId": {
+            "type": "string",
+            "nullable": true
+          },
+          "CRORE": {
+            "type": "boolean"
+          },
+          "quarter": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "boolean"
+          },
+          "filtertype": {
+            "type": "string",
+            "nullable": true
+          },
+          "useremail": {
+            "type": "string",
+            "nullable": true
+          },
+          "typedata": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pYears": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          },
+          "id3": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "frmdate": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ptarget": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "id1": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          },
+          "id3": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "frmdate": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "year": {
+            "type": "string",
+            "nullable": true
+          },
+          "month": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pupdatestatusBTPrice": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "refdt": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "statusid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

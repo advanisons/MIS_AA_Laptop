@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'http' " />
+  <ItemGroup>
+    <PackageReference Include="NETCoreBarcode" Version="1.1.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="clib">
+      <HintPath>..\..\masters\masters\masters\bin\Debug\net6.0\Clib.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SqlClient">
+      <HintPath>..\..\updatepassword\bin\Debug\net7.0\System.Data.SqlClient.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Pages\FineAirsys\" />
+    <None Remove="Pages\PO\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Pages\FineAirsys\" />
+    <Folder Include="Pages\PO\" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,90 @@
+﻿<Properties StartupConfiguration="{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|http">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/Picklist.cshtml.cs" relfile="QRBarcode/Pages/Picklist.cshtml.cs" line="190" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" line="455" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" line="1141" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" line="1114" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" line="1594" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/Rptech/AVControlBig.cshtml.cs" relfile="QRBarcode/Pages/Rptech/AVControlBig.cshtml.cs" line="36" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/Rptech/AVControlBig.cshtml.cs" relfile="QRBarcode/Pages/Rptech/AVControlBig.cshtml.cs" line="61" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/Picklist.cshtml.cs" relfile="QRBarcode/Pages/Picklist.cshtml.cs" line="214" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/Picklist.cshtml" relfile="QRBarcode/Pages/Picklist.cshtml" line="193" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/M-Gsticker.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/M-Gsticker.cshtml.cs" line="182" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/TestCertificatePrint.cshtml" relfile="QRBarcode/Pages/FineAirsys/TestCertificatePrint.cshtml" line="177" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/HepaSticker.cshtml" relfile="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml" line="210" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/HepaSticker.cshtml" relfile="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml" line="235" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" line="13" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" line="92" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" line="17" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" line="172" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" relfile="QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" line="196" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml" relfile="QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml" line="201" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/QRBarcode/QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml" relfile="QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml" line="260" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workbench ActiveDocument="QRBarcode/Pages/FineAirsys/TestCertificatePrint.cshtml">
+    <Files>
+      <File FileName="QRBarcode/Pages/FineAirsys/TestCertificatePrint.cshtml.cs" Line="153" Column="1" />
+      <File FileName="QRBarcode/Pages/FineAirsys/TestCertificatePrint.cshtml" Line="208" Column="1" />
+      <File FileName="QRBarcode/Program.cs" />
+      <File FileName="QRBarcode/Pages/Index.cshtml" />
+      <File FileName="QRBarcode/Pages/Index.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/boxcreation.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/boxcreation.cshtml" />
+      <File FileName="QRBarcode/Pages/FineAirsys/JobCartPrint.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/_ViewStart.cshtml" />
+      <File FileName="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml.cs" Line="17" Column="1" />
+      <File FileName="QRBarcode/Pages/FineAirsys/HepaSticker.cshtml" Line="235" Column="1" />
+      <File FileName="QRBarcode/Pages/FineAirsys/M-Gsticker.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/FineAirsys/DamperSticker.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/FineAirsys/GrillSticker.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/FineAirsys/M-G-RSticker.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/FineAirsys/VertivSticker.cshtml" Line="236" Column="1" />
+      <File FileName="QRBarcode/Pages/FineAirsys/VertivSticker.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/OnlyQR.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/PO/SynergyPO.cshtml" />
+      <File FileName="QRBarcode/Pages/PO/SynergyPO.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/Rptech/AVControlBig.cshtml" />
+      <File FileName="QRBarcode/Pages/Rptech/AVControlBig.cshtml.cs" Line="55" Column="1" />
+      <File FileName="QRBarcode/Pages/CraQC.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/LRLabel.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/Picklist.cshtml.cs" />
+      <File FileName="QRBarcode/Pages/Privacy.cshtml.cs" />
+      <File FileName="QRBarcode/GlobalTransaction.cs" />
+      <File FileName="QRBarcode/TokenAndSalt.cs" />
+      <File FileName="QRBarcode/Pages/Shared/_Layout.cshtml" />
+      <File FileName="QRBarcode/Pages/Shared/_Layout.cshtml.css" />
+      <File FileName="QRBarcode/Pages/OnlyQR.cshtml" />
+      <File FileName="QRBarcode/Pages/FineAirsys/M-G-RSticker.cshtml" />
+      <File FileName="QRBarcode/Pages/FineAirsys/M-Gsticker.cshtml" />
+      <File FileName="QRBarcode/Pages/FineAirsys/BoxPackingPrint.cshtml" />
+      <File FileName="QRBarcode/Pages/Rptech/RptPrintScan.cshtml.cs" Line="69" Column="55" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="QRBarcode" expanded="True">
+            <Node name="QRBarcode" expanded="True">
+              <Node name="Pages" expanded="True">
+                <Node name="FineAirsys" expanded="True">
+                  <Node name="HepaSticker.cshtml" expanded="True" />
+                  <Node name="TestCertificatePrint.cshtml" expanded="True" selected="True" />
+                </Node>
+                <Node name="Rptech" expanded="True">
+                  <Node name="AVControlBig.cshtml" expanded="True" />
+                  <Node name="RptPrintScan.cshtml" expanded="True" />
+                </Node>
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.ItemProperties.QRBarcode PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>

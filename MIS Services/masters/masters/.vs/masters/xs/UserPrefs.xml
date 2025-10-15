@@ -1,0 +1,76 @@
+﻿<Properties StartupConfiguration="{54B04CE6-B20F-47EB-B1A6-975200202B83}|profile">
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.masters PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="masters/checkduplicate.cs">
+    <Files>
+      <File FileName="masters/Controllers/AccountController.cs" Line="433" Column="41" />
+      <File FileName="masters/Model/mAccount.cs" />
+      <File FileName="masters/Param/pAccount.cs" Line="29" Column="35" />
+      <File FileName="masters/Controllers/LocationController.cs" />
+      <File FileName="masters/Model/mState.cs" />
+      <File FileName="masters/Controllers/SubRecordGroupController.cs" />
+      <File FileName="masters/Controllers/RecordGroupsController.cs" />
+      <File FileName="masters/Param/pRecordGroup.cs" />
+      <File FileName="masters/Param/pSubRecordGroup.cs" />
+      <File FileName="masters/Controllers/EmployeeController.cs" />
+      <File FileName="masters/Controllers/PartyTypeController.cs" />
+      <File FileName="masters/Controllers/ProductController.cs" Line="2339" Column="1" />
+      <File FileName="masters/Controllers/StkTypeController.cs" />
+      <File FileName="masters/Controllers/TaxController.cs" Line="25" Column="1" />
+      <File FileName="masters/Startup.cs" />
+      <File FileName="masters/Controllers/ModuleStatusController.cs" />
+      <File FileName="masters/Model/mModuleStatus.cs" />
+      <File FileName="masters/Controllers/UserMenuRightsController.cs" />
+      <File FileName="masters/Param/pUserMenuRights.cs" />
+      <File FileName="masters/checkduplicate.cs" Line="28" Column="1" />
+      <File FileName="masters/Param/pProduct.cs" Line="19" Column="1" />
+      <File FileName="masters/Param/pRegistration.cs" />
+      <File FileName="masters/Param/pEmployee.cs" />
+      <File FileName="masters/Model/mEmployee.cs" />
+      <File FileName="../../../../../usr/local/share/dotnet/sdk/7.0.317/Microsoft.Common.CurrentVersion.targets" />
+      <File FileName="masters/Controllers/GradeController.cs" Line="1" Column="1" />
+      <File FileName="masters/Program.cs" />
+      <File FileName="masters/Controllers/ProductAttriController.cs" Line="1" Column="1" />
+      <File FileName="masters/Helper/Dal.cs" />
+      <File FileName="masters/Controllers/RebSchemeMasterController.cs" />
+      <File FileName="masters/appsettings.json" Line="25" Column="105" />
+      <File FileName="masters/Controllers/LabelTemplateController.cs" />
+      <File FileName="masters/Controllers/PrintTypeController.cs" />
+      <File FileName="masters/Model/mPrintType.cs" />
+      <File FileName="masters/Model/mTax.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="masters" expanded="True">
+            <Node name="masters" expanded="True">
+              <Node name="Dependencies" expanded="True" />
+              <Node name="Controllers" expanded="True" />
+              <Node name="Helper" expanded="True" />
+              <Node name="Model" expanded="True" />
+              <Node name="Param" expanded="True" />
+              <Node name="checkduplicate.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/ProductController.cs" relfile="masters/Controllers/ProductController.cs" line="1572" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/ProductController.cs" relfile="masters/Controllers/ProductController.cs" line="1748" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/ProductController.cs" relfile="masters/Controllers/ProductController.cs" line="1880" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/SubRecordGroupController.cs" relfile="masters/Controllers/SubRecordGroupController.cs" line="26" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/SubRecordGroupController.cs" relfile="masters/Controllers/SubRecordGroupController.cs" line="149" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/RecordGroupsController.cs" relfile="masters/Controllers/RecordGroupsController.cs" line="174" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/LocationController.cs" relfile="masters/Controllers/LocationController.cs" line="485" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/UserMenuRightsController.cs" relfile="masters/Controllers/UserMenuRightsController.cs" line="134" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/Registration.cs" relfile="masters/Controllers/Registration.cs" line="38" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/Controllers/AccountController.cs" relfile="masters/Controllers/AccountController.cs" line="341" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/masters/masters/checkduplicate.cs" relfile="masters/checkduplicate.cs" line="27" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>

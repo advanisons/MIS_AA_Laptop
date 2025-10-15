@@ -1,0 +1,39 @@
+﻿<Properties StartupConfiguration="{8D38FD62-F07B-45DE-A578-E64F22C71E30}|profile">
+  <MonoDevelop.Ide.Workbench ActiveDocument="rptech/Startup.cs">
+    <Files>
+      <File FileName="rptech/Properties/launchSettings.json" />
+      <File FileName="../../../../../usr/local/share/dotnet/sdk/7.0.316/Microsoft.Common.CurrentVersion.targets" />
+      <File FileName="rptech/WeatherForecast.cs" />
+      <File FileName="rptech/TransactionNo.cs" />
+      <File FileName="rptech/Startup.cs" Line="33" Column="51" />
+      <File FileName="rptech/Controllers/BTPriceUploadController.cs" />
+      <File FileName="rptech/Helper/Dal.cs" />
+      <File FileName="rptech/Param/pBTPrice.cs" />
+      <File FileName="rptech/Model/mBTPrice.cs" />
+      <File FileName="rptech/Program.cs" />
+      <File FileName="rptech/checkduplicate.cs" />
+      <File FileName="rptech/appsettings.json" Line="14" Column="56" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="rptech" expanded="True">
+            <Node name="rptech" expanded="True" selected="True">
+              <Node name="Properties" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/rptech/rptech/Controllers/LabelTemplateController.cs" relfile="rptech/Controllers/LabelTemplateController.cs" line="21" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/rptech/rptech/Controllers/BTPriceUploadController.cs" relfile="rptech/Controllers/BTPriceUploadController.cs" line="27" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.ItemProperties.rptech PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MultiItemStartupConfigurations />
+</Properties>

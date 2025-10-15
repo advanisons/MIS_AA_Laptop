@@ -1,0 +1,24 @@
+﻿<Properties StartupConfiguration="{7E72211D-6F0E-485F-85EA-017FE445B263}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="profile/ProfileCommanClass.cs">
+    <Files>
+      <File FileName="profile/Controllers/UserRoleController.cs" Line="134" Column="14" />
+      <File FileName="profile/Helper/Dal.cs" Line="1" Column="1" />
+      <File FileName="profile/Clib.cs" Line="40" Column="15" />
+      <File FileName="profile/ProfileCommanClass.cs" Line="12" Column="6" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="profile" selected="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.ItemProperties.profile PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>

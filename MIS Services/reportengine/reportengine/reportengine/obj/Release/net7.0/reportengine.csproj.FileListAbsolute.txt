@@ -1,0 +1,91 @@
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/appsettings.Development.json
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/appsettings.json
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/reportengine
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/reportengine.deps.json
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/reportengine.runtimeconfig.json
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/reportengine.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/reportengine.pdb
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/Microsoft.OpenApi.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/Newtonsoft.Json.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/runtimes/win-arm64/native/sni.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/runtimes/win-x64/native/sni.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/runtimes/win-x86/native/sni.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/clib.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/dataclass.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/globalservices.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/clib.pdb
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/globalservices.pdb
+/Users/dj/Api/brick_services/reportengine/reportengine/bin/Release/net7.0/dataclass.pdb
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.csproj.AssemblyReference.cache
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.AssemblyInfoInputs.cache
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.AssemblyInfo.cs
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.csproj.CoreCompileInputs.cache
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.MvcApplicationPartsAssemblyInfo.cs
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.MvcApplicationPartsAssemblyInfo.cache
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/staticwebassets/msbuild.reportengine.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/staticwebassets/msbuild.build.reportengine.props
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/staticwebassets/msbuild.buildMultiTargeting.reportengine.props
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/staticwebassets/msbuild.buildTransitive.reportengine.props
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/staticwebassets.pack.json
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/staticwebassets.build.json
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/staticwebassets.development.json
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/scopedcss/bundle/reportengine.styles.css
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.csproj.CopyComplete
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/refint/reportengine.dll
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.pdb
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/reportengine.genruntimeconfig.cache
+/Users/dj/Api/brick_services/reportengine/reportengine/obj/Release/net7.0/ref/reportengine.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\appsettings.Development.json
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\appsettings.json
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\reportengine.staticwebassets.endpoints.json
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\reportengine.exe
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\reportengine.deps.json
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\reportengine.runtimeconfig.json
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\reportengine.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\reportengine.pdb
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\Microsoft.OpenApi.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\Newtonsoft.Json.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\System.Data.SqlClient.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\runtimes\win-arm64\native\sni.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\runtimes\win-x64\native\sni.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\runtimes\win-x86\native\sni.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\clib.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\dataclass.dll
+C:\MIS Services\reportengine\reportengine\reportengine\bin\Release\net7.0\globalservices.dll
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.csproj.AssemblyReference.cache
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.GeneratedMSBuildEditorConfig.editorconfig
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.AssemblyInfoInputs.cache
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.AssemblyInfo.cs
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.csproj.CoreCompileInputs.cache
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.MvcApplicationPartsAssemblyInfo.cs
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.MvcApplicationPartsAssemblyInfo.cache
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\scopedcss\bundle\reportengine.styles.css
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets.build.json
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets.development.json
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets.build.endpoints.json
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets\msbuild.reportengine.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets\msbuild.reportengine.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets\msbuild.build.reportengine.props
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets\msbuild.buildMultiTargeting.reportengine.props
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets\msbuild.buildTransitive.reportengine.props
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets.pack.json
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\staticwebassets.upToDateCheck.txt
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reporten.F7B07372.Up2Date
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.dll
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\refint\reportengine.dll
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.pdb
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\reportengine.genruntimeconfig.cache
+C:\MIS Services\reportengine\reportengine\reportengine\obj\Release\net7.0\ref\reportengine.dll

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "FV0cM7eHFWV9yXk24RPJB3P2MWxa55bFDJ/IgCcZAnA=",
+  "Source": "applications",
+  "BasePath": "_content/applications",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

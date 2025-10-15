@@ -1,0 +1,755 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "spapi",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/Role/GetRole": {
+      "post": {
+        "tags": [
+          "Role"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pGetRole"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pGetRole"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pGetRole"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Role/DeleteRole": {
+      "post": {
+        "tags": [
+          "Role"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleDelete"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleDelete"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleDelete"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Role/RoleModuleMappingSave": {
+      "post": {
+        "tags": [
+          "Role"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleModuleMappingSave"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleModuleMappingSave"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleModuleMappingSave"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Role/RoleModuleMappingUpdate": {
+      "post": {
+        "tags": [
+          "Role"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleModuleMappingUpdate"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleModuleMappingUpdate"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pRoleModuleMappingUpdate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Role/UserRoleMappingSave": {
+      "post": {
+        "tags": [
+          "Role"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pUserRoleMappingSave"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pUserRoleMappingSave"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pUserRoleMappingSave"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/WMS_OBDUpload": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/Get_OBDUpload": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pWms"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pWms"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pWms"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/DelOBDUpload": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pObduploaddelete"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pObduploaddelete"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pObduploaddelete"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/WMS_StockUpload": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/Get_BinData": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBindata"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBindata"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBindata"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/DeleteBin": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBindelete"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBindelete"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBindelete"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/BinToBinTransfer": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBintransfer"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBintransfer"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/pBintransfer"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/WMSGeneratePL": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WMS/WMSSavePL": {
+      "post": {
+        "tags": [
+          "WMS"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "pBindata": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "locationid": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pBindelete": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "locationid": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "isactive": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pBintransfer": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "userid": {
+            "type": "string",
+            "nullable": true
+          },
+          "tolocation": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromlocation": {
+            "type": "string",
+            "nullable": true
+          },
+          "pushtype": {
+            "type": "string",
+            "nullable": true
+          },
+          "date": {
+            "type": "string",
+            "nullable": true
+          },
+          "wmsstkid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pGetRole": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "id1": {
+            "type": "string",
+            "nullable": true
+          },
+          "id2": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pObduploaddelete": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "obdno": {
+            "type": "string",
+            "nullable": true
+          },
+          "eanno": {
+            "type": "string",
+            "nullable": true
+          },
+          "recordid": {
+            "type": "string",
+            "nullable": true
+          },
+          "noofrows": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pRoleDelete": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "roleid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pRoleModuleMappingSave": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "_pushtype": {
+            "type": "string",
+            "nullable": true
+          },
+          "parentmenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "childmenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "menuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "moduleid": {
+            "type": "string",
+            "nullable": true
+          },
+          "userid": {
+            "type": "string",
+            "nullable": true
+          },
+          "favourite": {
+            "type": "string",
+            "nullable": true
+          },
+          "usermenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "save": {
+            "type": "string",
+            "nullable": true
+          },
+          "update": {
+            "type": "string",
+            "nullable": true
+          },
+          "delete": {
+            "type": "string",
+            "nullable": true
+          },
+          "umid": {
+            "type": "string",
+            "nullable": true
+          },
+          "roleid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pRoleModuleMappingUpdate": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "_pushtype": {
+            "type": "string",
+            "nullable": true
+          },
+          "parentmenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "childmenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "menuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "moduleid": {
+            "type": "string",
+            "nullable": true
+          },
+          "userid": {
+            "type": "string",
+            "nullable": true
+          },
+          "favourite": {
+            "type": "string",
+            "nullable": true
+          },
+          "usermenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "save": {
+            "type": "string",
+            "nullable": true
+          },
+          "update": {
+            "type": "string",
+            "nullable": true
+          },
+          "delete": {
+            "type": "string",
+            "nullable": true
+          },
+          "umid": {
+            "type": "string",
+            "nullable": true
+          },
+          "roleid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pUserRoleMappingSave": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "parentmenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "childmenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "menuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "moduleid": {
+            "type": "string",
+            "nullable": true
+          },
+          "userid": {
+            "type": "string",
+            "nullable": true
+          },
+          "favourite": {
+            "type": "string",
+            "nullable": true
+          },
+          "usermenuid": {
+            "type": "string",
+            "nullable": true
+          },
+          "save": {
+            "type": "string",
+            "nullable": true
+          },
+          "update": {
+            "type": "string",
+            "nullable": true
+          },
+          "delete": {
+            "type": "string",
+            "nullable": true
+          },
+          "umid": {
+            "type": "string",
+            "nullable": true
+          },
+          "roleid": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pWms": {
+        "type": "object",
+        "properties": {
+          "tokan": {
+            "type": "string",
+            "nullable": true
+          },
+          "querytype": {
+            "type": "string",
+            "nullable": true
+          },
+          "locationid": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromdtae": {
+            "type": "string",
+            "nullable": true
+          },
+          "todate": {
+            "type": "string",
+            "nullable": true
+          },
+          "statusid": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "search": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

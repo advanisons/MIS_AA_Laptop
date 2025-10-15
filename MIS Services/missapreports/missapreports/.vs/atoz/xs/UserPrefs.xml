@@ -1,0 +1,45 @@
+﻿<Properties StartupConfiguration="{F38C6C78-8F7B-47E3-9143-0159EB2513C3}|profile">
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.atoz PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workbench ActiveDocument="atoz/Controllers/ChallanCreationController.cs">
+    <Files>
+      <File FileName="atoz/Controllers/ChallanCreationController.cs" Line="396" Column="66" />
+      <File FileName="atoz/Helper/Dal.cs" />
+      <File FileName="atoz/Model/mChallanCreation.cs" />
+      <File FileName="atoz/Param/pChallanCreation.cs" />
+      <File FileName="atoz/appsettings.json" />
+      <File FileName="atoz/checkduplicate.cs" />
+      <File FileName="atoz/Program.cs" />
+      <File FileName="atoz/Startup.cs" />
+      <File FileName="atoz/Properties/launchSettings.json" />
+      <File FileName="atoz/TransactionNo.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="atoz" expanded="True">
+            <Node name="atoz" expanded="True">
+              <Node name="Dependencies" expanded="True" />
+              <Node name="Controllers" expanded="True">
+                <Node name="ChallanCreationController.cs" selected="True" />
+              </Node>
+              <Node name="Model" expanded="True" />
+              <Node name="Param" expanded="True" />
+              <Node name="Properties" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/atoz/atoz/Controllers/ChallanCreationController.cs" relfile="atoz/Controllers/ChallanCreationController.cs" line="30" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/atoz/atoz/TransactionNo.cs" relfile="atoz/TransactionNo.cs" line="10" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/atoz/atoz/Controllers/ChallanCreationController.cs" relfile="atoz/Controllers/ChallanCreationController.cs" line="124" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/atoz/atoz/Controllers/ChallanCreationController.cs" relfile="atoz/Controllers/ChallanCreationController.cs" line="119" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>

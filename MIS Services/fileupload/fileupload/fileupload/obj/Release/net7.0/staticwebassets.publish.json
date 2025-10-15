@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "DcOiC5XpOJERXnNSrXMBxWjfl+dLm1rDvDBiN2rLzD0=",
+  "Source": "fileupload",
+  "BasePath": "_content/fileupload",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

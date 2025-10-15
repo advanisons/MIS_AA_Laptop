@@ -1,0 +1,289 @@
+﻿@page
+@model QRBarcode.Pages.M_GstickerModel
+@{
+    ViewData["Title"] = "Brick";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- Include JsBarcode library -->
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        @@media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            .label {
+                page-break-inside: avoid;
+            }
+        }
+
+        button.print-button {
+            width: 40px;
+            height: 50px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            margin-left: 50%;
+        }
+
+            span.print-icon, span.print-icon::before, span.print-icon::after, button.print-button:hover .print-icon::after {
+                border: solid 3px black;
+            }
+
+                span.print-icon::after {
+                    border-width: 2px;
+                }
+
+        span.print-icon {
+            position: relative;
+            display: inline-block;
+            padding: 0;
+            margin-top: 20%;
+            width: 60%;
+            height: 35%;
+            background: #fff;
+            border-radius: 20% 20% 0 0;
+        }
+
+            span.print-icon::before {
+                content: " ";
+                position: absolute;
+                bottom: 100%;
+                left: 12%;
+                right: 12%;
+                height: 110%;
+                transition: height .2s .15s;
+            }
+
+            span.print-icon::after {
+                content: " ";
+                position: absolute;
+                top: 55%;
+                left: 12%;
+                right: 12%;
+                height: 0%;
+                background: #fff;
+                background-repeat: no-repeat;
+                background-size: 70% 90%;
+                background-position: center;
+                background-image: linear-gradient( to top, #fff 0, #fff 14%, #333 14%, #333 28%, #fff 28%, #fff 42%, #333 42%, #333 56%, #fff 56%, #fff 70%, #333 70%, #333 84%, #fff 84%, #fff 100% );
+                transition: height .2s, border-width 0s .2s, width 0s .2s;
+            }
+
+        button.print-button:hover {
+            cursor: pointer;
+        }
+
+            button.print-button:hover .print-icon::before {
+                height: 0px;
+                transition: height .2s;
+            }
+
+            button.print-button:hover .print-icon::after {
+                height: 120%;
+                transition: height .2s .15s, border-width 0s .16s;
+            }
+
+
+        .hide-button {
+            display: none;
+        }
+
+
+
+
+
+
+
+
+
+        table {
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+
+        td,
+        th {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .header-table td,
+        .footer-table td {
+            border: #000;
+            padding: 3px;
+        }
+
+        .title {
+            text-align: center;
+            font-weight: 900;
+            font-size: 30px;
+            color: #000;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .tdhide {
+            border: none;
+            border-color: white;
+        }
+
+        table,
+        th,
+        td {
+            border: none;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+</head>
+<body>
+
+    <button class="print-button" onclick="window.print()">
+        <span class="print-icon"></span>
+    </button>
+
+
+
+        @for (int i = 0; i < Model.TableData.Rows.Count; i++)
+        {
+
+            var row = Model.TableData.Rows[i];
+            var qrno = @Model.TableData.Rows[i]["QR_NO"];
+            var newqrno = "";
+        string type = "";
+
+            if (Model.TableData.Columns.Contains("NEW_QR"))
+            {
+                newqrno = row["NEW_QR"]?.ToString();
+            }
+        var typeValue = Convert.ToString(Model.TableData.Rows[i]["TYPE"])?.Trim().ToUpper(); // normalize casing and trim
+        switch (typeValue)
+        {
+            case "FLANGE TYPE":
+                type = "F";
+                break;
+            case "BOX TYPE":
+                type = "B";
+                break;
+            default:
+                type = "";
+                break;
+
+        }
+        <table>
+            <tr>
+                <!-- LEFT: TEXT BLOCK -->
+                <td style="   width: 82%;
+    font-weight: bold;
+    padding-top: 12px;">
+                    <div>
+                        <span style="padding-left: 90px;">
+                            @Model.TableData.Rows[i]["COL_19"] &nbsp;@type
+                        </span>
+                    </div>
+                    <div style="padding-top: 30px;">
+                        <span style="padding-left: 90px;">
+                            @Model.TableData.Rows[i]["GRADE"]
+                        </span>
+                    </div>
+                    
+                </td>
+
+                <!-- RIGHT: QR CODE -->
+                <td>
+                    <div id="qrcode-@qrno.ToString().Replace(" ", "").Replace("/", "").Replace(":", "")"
+                         class="qrcode"
+                         data-qrtext="@($"qrskn.in/?c=5&v=T&q={@newqrno}")"
+                         style="width: 64px; height: 64px; display: inline-block;    padding-top: 10px;">
+                    </div>
+                </td>
+               
+            </tr>
+          
+        </table>
+         <table>
+            <tr>
+                <td style="    width: 100%;
+    font-weight: bold; padding-top: 20px;">
+                    <span style="    padding-left: 90px;">
+                        @qrno
+                    </span>
+                    <span style="padding-left: 18px;">
+                        @Model.TableData.Rows[i]["DT"]
+                    </span>
+                </td>
+            </tr>
+            </table>
+
+        
+                @*     <table style="width: 100%; table-layout: fixed;"> *@
+                @*         <tr> *@
+                @*             <!-- LEFT: TEXT BLOCK --> *@
+                @* <td style="width: 50%; font-weight: @Model.TableDatabrcode.Rows[0]["FONT_WEIGHT_1"]; vertical-align: top; padding-left: @Model.TableDatabrcode.Rows[0]["MARGIN_LEFT"];"> *@
+                @*                 <div style="margin-top: 10px;"> *@
+                @*         <span style="font-size:  @Model.TableDatabrcode.Rows[0]["FONT_SIZE_1"]; line-height:  @Model.TableDatabrcode.Rows[0]["LINE_HEIGHT_1"];"> *@
+                @*             @Model.TableData.Rows[i]["COL_19"] &nbsp;@type *@
+                @*                     </span> *@
+                @*                 </div> *@
+                @*                 <div style="margin-top: 20px;"> *@
+                @*         <span style="font-size: @Model.TableDatabrcode.Rows[0]["FONT_SIZE_2"]; line-height: @Model.TableDatabrcode.Rows[0]["LINE_HEIGHT_2"];"> *@
+                @*             @Model.TableData.Rows[i]["GRADE"] *@
+                @*                     </span> *@
+                @*                 </div> *@
+                @*                 <div style="margin-top: 32px;"> *@
+                @*         <span style="font-size:@Model.TableDatabrcode.Rows[0]["FONT_SIZE_3"]; line-height:  @Model.TableDatabrcode.Rows[0]["LINE_HEIGHT_3"]; white-space: nowrap;"> *@
+                @*             @qrno&nbsp;&nbsp;@Model.TableData.Rows[i]["DT"] *@
+                @*                     </span> *@
+                @*                 </div> *@
+                @*             </td> *@
+
+                @*             <!-- RIGHT: QR CODE --> *@
+                @*             <td style="width: 50%; vertical-align: middle; text-align: center;"> *@
+                @*                 <div id="qrcode-@qrno.ToString().Replace(" ", "").Replace("/", "").Replace(":", "")" *@
+                @*                      class="qrcode" *@
+                @*          data-qrtext="@($"qrskn.in/?c=5&v=T&q={@newqrno}")" *@
+                @*                      style="width: 64px; height: 64px; display: inline-block;"> *@
+                @*                 </div> *@
+                @*             </td> *@
+                @*         </tr> *@
+                @*     </table> *@
+               
+
+
+        }
+   
+
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+    window.onload = function () {
+            document.querySelectorAll('.qrcode').forEach(function (el) {
+                const text = el.getAttribute('data-qrtext');
+                new QRCode(el, {
+                    text: text,
+                    width: 64,
+                    height: 64
+                });
+            });
+        };</script>
+
+</script>
+
+</html>

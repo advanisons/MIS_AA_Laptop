@@ -1,0 +1,30 @@
+﻿<Properties StartupConfiguration="{036F79E0-E955-421E-BE41-D54AFFE16386}|profile">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/rptech/rptech/Controllers/LabelTemplateController.cs" relfile="rptech/Controllers/LabelTemplateController.cs" line="21" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="rptech/Controllers/LabelTemplateController.cs">
+    <Files>
+      <File FileName="rptech/Properties/launchSettings.json" />
+      <File FileName="rptech/Controllers/LabelTemplateController.cs" Line="11" Column="17" />
+      <File FileName="rptech/Param/LabelPrinting/pLabelPrintingSave.cs" />
+      <File FileName="../../../../../usr/local/share/dotnet/sdk/7.0.316/Microsoft.Common.CurrentVersion.targets" Line="2352" Column="5" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="rptech" expanded="True">
+            <Node name="rptech" expanded="True">
+              <Node name="Properties" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.rptech PreferredExecutionTarget="/Applications/Google Chrome.app" />
+</Properties>

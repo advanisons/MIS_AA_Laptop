@@ -1,0 +1,46 @@
+﻿<Properties StartupConfiguration="{B1845FE5-437E-4ACF-B7C7-EB55767F2F12}|profile">
+  <MonoDevelop.Ide.Workbench ActiveDocument="barcodelabel/Startup.cs">
+    <Files>
+      <File FileName="barcodelabel/Helper/Dal.cs" />
+      <File FileName="barcodelabel/checkduplicate.cs" />
+      <File FileName="barcodelabel/Program.cs" />
+      <File FileName="barcodelabel/Startup.cs" Line="32" Column="18" />
+      <File FileName="barcodelabel/WeatherForecast.cs" />
+      <File FileName="barcodelabel/appsettings.Development.json" />
+      <File FileName="barcodelabel/Model/Label/mLabel.cs" />
+      <File FileName="barcodelabel/Controllers/LabelController.cs" />
+      <File FileName="barcodelabel/appsettings.json" />
+      <File FileName="barcodelabel/Param/Label/pLabel.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="barcodelabel" expanded="True">
+            <Node name="barcodelabel" expanded="True">
+              <Node name="Dependencies" expanded="True">
+                <Node name="PackageDependencies" expanded="True" />
+              </Node>
+              <Node name="Controllers" expanded="True" />
+              <Node name="Helper" expanded="True" />
+              <Node name="Model" expanded="True">
+                <Node name="Label" expanded="True" />
+              </Node>
+              <Node name="Param" expanded="True">
+                <Node name="Label" expanded="True" />
+              </Node>
+              <Node name="appsettings.json" expanded="True" />
+              <Node name="Startup.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.barcodelabel PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>

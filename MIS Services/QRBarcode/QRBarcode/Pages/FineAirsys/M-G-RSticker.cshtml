@@ -1,0 +1,370 @@
+﻿@page
+@model QRBarcode.Pages.M_G_RStickerModel
+@{
+    ViewData["Title"] = "Micron-Grade-Reference Sticker";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- Include JsBarcode library -->
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        button.print-button {
+            width: 40px;
+            height: 50px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            margin-left: 50%;
+        }
+
+            span.print-icon, span.print-icon::before, span.print-icon::after, button.print-button:hover .print-icon::after {
+                border: solid 3px black;
+            }
+
+                span.print-icon::after {
+                    border-width: 2px;
+                }
+
+        span.print-icon {
+            position: relative;
+            display: inline-block;
+            padding: 0;
+            margin-top: 10%;
+            width: 60%;
+            height: 35%;
+            background: #fff;
+            border-radius: 20% 20% 0 0;
+        }
+
+            span.print-icon::before {
+                content: " ";
+                position: absolute;
+                bottom: 100%;
+                left: 12%;
+                right: 12%;
+                height: 110%;
+                transition: height .2s .15s;
+            }
+
+            span.print-icon::after {
+                content: " ";
+                position: absolute;
+                top: 55%;
+                left: 12%;
+                right: 12%;
+                height: 0%;
+                background: #fff;
+                background-repeat: no-repeat;
+                background-size: 70% 90%;
+                background-position: center;
+                background-image: linear-gradient( to top, #fff 0, #fff 14%, #333 14%, #333 28%, #fff 28%, #fff 42%, #333 42%, #333 56%, #fff 56%, #fff 70%, #333 70%, #333 84%, #fff 84%, #fff 100% );
+                transition: height .2s, border-width 0s .2s, width 0s .2s;
+            }
+
+        button.print-button:hover {
+            cursor: pointer;
+        }
+
+            button.print-button:hover .print-icon::before {
+                height: 0px;
+                transition: height .2s;
+            }
+
+            button.print-button:hover .print-icon::after {
+                height: 120%;
+                transition: height .2s .15s, border-width 0s .16s;
+            }
+
+
+        .hide-button {
+            display: none;
+        }
+
+        svg {
+            width: 200px; /* Control the overall width of the barcode */
+            /* You can adjust the width as per your requirement */
+        }
+
+        body,
+        p,
+        a,
+        span,
+        td {
+            font-size: 9pt;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            margin-left: 2em;
+            margin-right: 2em;
+        }
+
+
+
+        .page {
+            /* height: 947px; */
+            padding-top: 1px;
+            page-break-before: avoid;
+            font-family: Arial, Helvetica, sans-serif;
+            position: relative;
+            /* border-bottom: 1px solid #000; */
+        }
+
+        /* hr { */
+        /*     border-color: #000; */
+        /*     border-style: solid; */
+        /*     border-width: 1px 0 0; */
+        /*     clear: both; */
+        /*     margin: 0; */
+        /*     height: 0; */
+        /* } */
+
+        table {
+            /* border-collapse: collapse; */
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+
+        td,
+        th {
+            /* border: 1px solid black; */
+            /* padding: 2px; */
+            text-align: left;
+        }
+
+        /* .header-table td, */
+        /* .footer-table td { */
+        /*     border: #000; */
+        /*     padding: 3px; */
+        /* } */
+
+        .title {
+            text-align: center;
+            font-weight: 900;
+            font-size: 30px;
+            color: #000;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .tdhide {
+            border: none;
+            border-color: white;
+        }
+
+        /* table, */
+        /* th, */
+        /* td { */
+        /*     border: 1px solid black; */
+        /* } */
+
+        .qr-wrapper {
+            position: relative;
+            display: inline-block;
+            background-color: white;
+            padding: 5px;
+        }
+
+            .qr-wrapper::after {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                z-index: 2;
+            }
+    </style>
+
+</head>
+<body>
+
+    <button class="print-button" onclick="window.print()">
+        <span class="print-icon"></span>
+    </button>
+
+
+    @for (int i = 0; i < Model.TableData.Rows.Count; i++)
+    {
+
+        var row = Model.TableData.Rows[i];
+        var qrno = @Model.TableData.Rows[i]["QR_NO"];
+        var newqrno = "";
+        string type = "";
+
+        if (Model.TableData.Columns.Contains("NEW_QR"))
+        {
+            newqrno = row["NEW_QR"]?.ToString();
+        }
+        var typeValue = Convert.ToString(Model.TableData.Rows[i]["TYPE"])?.Trim().ToUpper(); // normalize casing and trim
+        switch (typeValue)
+        {
+            case "FLANGE TYPE":
+                type = "F";
+                break;
+            case "BOX TYPE":
+                type = "B";
+                break;
+            default:
+                type = "";
+                break;
+
+        }
+
+
+        <table>
+            <tr>
+                <td style="padding-left: 135px;
+    padding-top: 31px;
+    font-weight: bold;">
+                    @Model.TableData.Rows[i]["COL_19"]
+                </td>
+            </tr>
+            <tr>
+                <td style="    padding-left: 135px;
+    padding-top: 2px;
+    font-weight: bold;
+}">
+                    @Model.TableData.Rows[i]["GRADE"]
+                </td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td style="    padding-left: 62px; font-weight: bold;">
+                    @qrno &nbsp;|&nbsp;@Model.date&nbsp;|&nbsp;@type
+                </td>
+            </tr>
+        </table>
+
+
+    }
+
+
+
+
+
+
+
+@*     <div style="display: @(Model.tabid == "1" ? "block" : "none");">
+        @foreach (var row in Model.PicklistRows)
+        {
+            <div 
+
+                style="
+                font-family:@Model.font_family;
+                height: 3.5cm;
+                width: 7.0cm;
+                margin-bottom:@Model.margin_bottom;
+                margin-right:@Model.margin_right;
+                padding-bottom:@Model.padding_bottom;
+                padding-right:@Model.padding_right;
+                padding-top:@Model.padding_top;
+                text-wrap:@Model.text_wrap;
+                ">
+
+                <table style="margin-left:@Model.margin_left">
+                    <tr style="margin-top: 10px;">
+                        <td style="
+                    font-weight:@Model.font_weight1;
+                    font-size:@Model.font_size1;
+   padding:10px;
+                    line-height:@Model.line_height1;">
+                            @row.col19
+                        </td>
+                    </tr>
+                    <tr style="margin-top: 6px;">
+                        <td style="
+                    font-weight:@Model.font_weight1;
+                    font-size:@Model.font_size2;
+                    line-height:@Model.line_height2;
+                    padding: 0;">
+                            @row.grade
+                        </td>
+                    </tr>
+                </table>
+                  <table>
+                <tr style="margin-top: 6px;">
+                    <td style="
+                font-weight:@Model.font_weight1;
+                font-size:@Model.font_size3;
+                line-height:@Model.line_height3;
+                padding-left:95px;">
+                        @row.qrnoo&nbsp;|&nbsp;@Model.date&nbsp;|&nbsp;@Model.typee
+                    </td>
+                </tr>
+                </table>
+            </div>
+        }
+        </div>
+    
+ 
+        <div style="display: @(Model.tabid == "0" ? "block" : "none");">
+            @foreach (var row1 in Model.JobCardPrintRows)
+            {
+            <div style="
+                font-family:@Model.font_family;
+                height: 3.5cm;
+                width: 7.0cm;
+                margin-bottom:@Model.margin_bottom;
+                margin-right:@Model.margin_right;
+                padding-bottom:@Model.padding_bottom;
+                padding-right:@Model.padding_right;
+                padding-top:@Model.padding_top;
+                text-wrap:@Model.text_wrap;
+                    ">
+
+                <table style="margin-left:@Model.margin_left">
+                    <tr style="margin-top: 10px;">
+                        <td style="
+                    font-weight:@Model.font_weight1;
+                    font-size:@Model.font_size1;
+   padding:10px;
+                    line-height:@Model.line_height1;">
+                            @row1.col19
+                        </td>
+                    </tr>
+                    <tr style="margin-top: 6px;">
+                        <td style="
+                    font-weight:@Model.font_weight1;
+                    font-size:@Model.font_size2;
+                    line-height:@Model.line_height2;
+                    padding: 0;">
+                            @row1.grade
+                        </td>
+                    </tr>
+                </table>
+                <table>
+                    <tr style="margin-top: 6px;">
+                        <td style="
+                font-weight:@Model.font_weight1;
+                font-size:@Model.font_size3;
+                line-height:@Model.line_height3;
+                padding-left:95px;">
+                            @row1.qrno&nbsp;|&nbsp;@Model.date&nbsp;|&nbsp;@Model.typee
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        }
+    </div>
+
+ *@
+    
+    
+  
+
+</body>
+</html>

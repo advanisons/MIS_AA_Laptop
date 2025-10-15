@@ -1,0 +1,316 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MISV2\\MIS Services\\QRBarcode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|c:\\misv2\\mis services\\qrbarcode\\qrbarcode\\pages\\rptech\\rptprintscan2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|solutionrelative:qrbarcode\\pages\\rptech\\rptprintscan2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|c:\\misv2\\mis services\\qrbarcode\\qrbarcode\\pages\\rptech\\rptprintscan2.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|solutionrelative:qrbarcode\\pages\\rptech\\rptprintscan2.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|c:\\misv2\\mis services\\qrbarcode\\qrbarcode\\pages\\rptech\\rptprintscan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|solutionrelative:qrbarcode\\pages\\rptech\\rptprintscan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|c:\\misv2\\mis services\\qrbarcode\\qrbarcode\\pages\\rptech\\rptprintscan.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|solutionrelative:qrbarcode\\pages\\rptech\\rptprintscan.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|c:\\misv2\\mis services\\qrbarcode\\qrbarcode\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|solutionrelative:qrbarcode\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|c:\\misv2\\mis services\\qrbarcode\\qrbarcode\\globaltransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|solutionrelative:qrbarcode\\globaltransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\VertivSticker.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|c:\\misv2\\mis services\\qrbarcode\\qrbarcode\\pages\\onlyqr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCF32D1E-72CD-4FC5-B534-316DD61904A2}|QRBarcode\\QRBarcode.csproj|solutionrelative:qrbarcode\\pages\\onlyqr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\JobCartPrint.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\DamperSticker.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-Gsticker.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\VertivSticker.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\DamperSticker.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\HepaSticker.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\GrillSticker.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\GrillSticker.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\BoxPackingPrint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\HepaSticker.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\BoxPackingPrint.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-G-RSticker.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-Gsticker.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-G-RSticker.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RptPrintScan2.cshtml.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\Rptech\\RptPrintScan2.cshtml.cs",
+              "RelativeDocumentMoniker": "QRBarcode\\Pages\\Rptech\\RptPrintScan2.cshtml.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\Rptech\\RptPrintScan2.cshtml.cs",
+              "RelativeToolTip": "QRBarcode\\Pages\\Rptech\\RptPrintScan2.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:40:37.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RptPrintScan2.cshtml",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\Rptech\\RptPrintScan2.cshtml",
+              "RelativeDocumentMoniker": "QRBarcode\\Pages\\Rptech\\RptPrintScan2.cshtml",
+              "ToolTip": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\Rptech\\RptPrintScan2.cshtml",
+              "RelativeToolTip": "QRBarcode\\Pages\\Rptech\\RptPrintScan2.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAJcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T11:40:20.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RptPrintScan.cshtml.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\Rptech\\RptPrintScan.cshtml.cs",
+              "RelativeDocumentMoniker": "QRBarcode\\Pages\\Rptech\\RptPrintScan.cshtml.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\Rptech\\RptPrintScan.cshtml.cs",
+              "RelativeToolTip": "QRBarcode\\Pages\\Rptech\\RptPrintScan.cshtml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:58:27.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RptPrintScan.cshtml",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\Rptech\\RptPrintScan.cshtml",
+              "RelativeDocumentMoniker": "QRBarcode\\Pages\\Rptech\\RptPrintScan.cshtml",
+              "ToolTip": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\Rptech\\RptPrintScan.cshtml",
+              "RelativeToolTip": "QRBarcode\\Pages\\Rptech\\RptPrintScan.cshtml",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAAAKsAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T09:58:03.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\appsettings.json",
+              "RelativeDocumentMoniker": "QRBarcode\\appsettings.json",
+              "ToolTip": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\appsettings.json",
+              "RelativeToolTip": "QRBarcode\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T09:58:02.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GlobalTransaction.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\GlobalTransaction.cs",
+              "RelativeDocumentMoniker": "QRBarcode\\GlobalTransaction.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\GlobalTransaction.cs",
+              "RelativeToolTip": "QRBarcode\\GlobalTransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:44:28.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DamperSticker.cshtml",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\DamperSticker.cshtml",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\DamperSticker.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T06:22:27.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "M-Gsticker.cshtml",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-Gsticker.cshtml",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-Gsticker.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T05:14:16.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VertivSticker.cshtml",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\VertivSticker.cshtml",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\VertivSticker.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T05:32:18.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DamperSticker.cshtml.cs",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\DamperSticker.cshtml.cs",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\DamperSticker.cshtml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T06:11:28.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HepaSticker.cshtml.cs",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\HepaSticker.cshtml.cs",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\HepaSticker.cshtml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T05:13:10.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VertivSticker.cshtml.cs",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\VertivSticker.cshtml.cs",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\VertivSticker.cshtml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T05:32:23.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JobCartPrint.cshtml.cs",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\JobCartPrint.cshtml.cs",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\JobCartPrint.cshtml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T05:14:08.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GrillSticker.cshtml.cs",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\GrillSticker.cshtml.cs",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\GrillSticker.cshtml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T06:23:57.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GrillSticker.cshtml",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\GrillSticker.cshtml",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\GrillSticker.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T06:24:01.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BoxPackingPrint.cshtml",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\BoxPackingPrint.cshtml",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\BoxPackingPrint.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T06:46:11.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HepaSticker.cshtml",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\HepaSticker.cshtml",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\HepaSticker.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T06:50:21.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OnlyQR.cshtml",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\OnlyQR.cshtml",
+              "RelativeDocumentMoniker": "QRBarcode\\Pages\\OnlyQR.cshtml",
+              "ToolTip": "C:\\MISV2\\MIS Services\\QRBarcode\\QRBarcode\\Pages\\OnlyQR.cshtml",
+              "RelativeToolTip": "QRBarcode\\Pages\\OnlyQR.cshtml",
+              "ViewState": "AgIAAAABAAAAAAAAAIBJwOwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T06:53:57.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BoxPackingPrint.cshtml.cs",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\BoxPackingPrint.cshtml.cs",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\BoxPackingPrint.cshtml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T06:33:29.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "M-G-RSticker.cshtml",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-G-RSticker.cshtml",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-G-RSticker.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-03T05:12:29.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "M-Gsticker.cshtml.cs",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-Gsticker.cshtml.cs",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-Gsticker.cshtml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T05:14:29.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "M-G-RSticker.cshtml.cs",
+              "DocumentMoniker": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-G-RSticker.cshtml.cs",
+              "ToolTip": "E:\\19-04-2025\\brick_services\\QRBarcode\\QRBarcode\\Pages\\M-G-RSticker.cshtml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T05:12:33.585Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

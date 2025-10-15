@@ -1,0 +1,45 @@
+﻿<Properties StartupConfiguration="{B1845FE5-437E-4ACF-B7C7-EB55767F2F12}|profile">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="barcodelabel/WeatherForecast.cs">
+    <Files>
+      <File FileName="barcodelabel/Helper/Dal.cs" Line="1" Column="1" />
+      <File FileName="barcodelabel/checkduplicate.cs" Line="1" Column="1" />
+      <File FileName="barcodelabel/Program.cs" Line="1" Column="1" />
+      <File FileName="barcodelabel/Startup.cs" Line="70" Column="26" />
+      <File FileName="barcodelabel/WeatherForecast.cs" Line="1" Column="23" />
+      <File FileName="barcodelabel/appsettings.Development.json" Line="1" Column="1" />
+      <File FileName="barcodelabel/Model/Label/mLabel.cs" Line="1" Column="1" />
+      <File FileName="barcodelabel/Controllers/LabelController.cs" Line="1" Column="1" />
+      <File FileName="barcodelabel/appsettings.json" Line="1" Column="1" />
+      <File FileName="barcodelabel/Param/Label/pLabel.cs" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="barcodelabel" expanded="True">
+            <Node name="barcodelabel" expanded="True" selected="True">
+              <Node name="Dependencies" expanded="True">
+                <Node name="PackageDependencies" expanded="True" />
+              </Node>
+              <Node name="Controllers" expanded="True" />
+              <Node name="Helper" expanded="True" />
+              <Node name="Model" expanded="True">
+                <Node name="Label" expanded="True" />
+              </Node>
+              <Node name="Param" expanded="True">
+                <Node name="Label" expanded="True" />
+              </Node>
+              <Node name="appsettings.json" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.barcodelabel PreferredExecutionTarget="/Applications/Google Chrome.app" />
+</Properties>

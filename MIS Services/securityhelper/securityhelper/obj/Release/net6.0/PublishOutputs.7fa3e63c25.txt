@@ -1,0 +1,8 @@
+C:\PublishSecurityhelper\securityhelper.dll
+C:\PublishSecurityhelper\securityhelper.deps.json
+C:\PublishSecurityhelper\securityhelper.pdb
+C:\PublishSecurityhelper\Microsoft.AspNetCore.WebUtilities.dll
+C:\PublishSecurityhelper\Microsoft.Extensions.Primitives.dll
+C:\PublishSecurityhelper\Microsoft.Net.Http.Headers.dll
+C:\PublishSecurityhelper\System.Text.Encodings.Web.dll
+C:\PublishSecurityhelper\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll

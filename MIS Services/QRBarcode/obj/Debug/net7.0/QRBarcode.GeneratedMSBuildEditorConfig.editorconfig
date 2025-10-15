@@ -1,0 +1,77 @@
+is_global = true
+build_property.TargetFramework = net7.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = QRBarcode
+build_property.RootNamespace = QRBarcode
+build_property.ProjectDir = D:\Sejal\Brick Code\3\brick_services\QRBarcode\
+build_property.RazorLangVersion = 7.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Sejal\Brick Code\3\brick_services\QRBarcode
+build_property._RazorSourceGeneratorDebug = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UVJCYXJjb2RlXFBhZ2VzXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UVJCYXJjb2RlXFBhZ2VzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/Pages/LRLabel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UVJCYXJjb2RlXFBhZ2VzXExSTGFiZWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UVJCYXJjb2RlXFBhZ2VzXFByaXZhY3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UVJCYXJjb2RlXFBhZ2VzXFNoYXJlZFxfVmFsaWRhdGlvblNjcmlwdHNQYXJ0aWFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UVJCYXJjb2RlXFBhZ2VzXF9WaWV3SW1wb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UVJCYXJjb2RlXFBhZ2VzXF9WaWV3U3RhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-o24rooyhne
+
+[D:/Sejal/Brick Code/3/brick_services/QRBarcode/QRBarcode/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UVJCYXJjb2RlXFBhZ2VzXFNoYXJlZFxfTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-wacxlg54ks

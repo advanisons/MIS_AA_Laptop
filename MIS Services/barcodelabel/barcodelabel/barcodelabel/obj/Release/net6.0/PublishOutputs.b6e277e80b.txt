@@ -1,0 +1,17 @@
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/profile
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/appsettings.Development.json
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/appsettings.json
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/profile.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/profile.deps.json
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/profile.runtimeconfig.json
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/profile.pdb
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/Microsoft.OpenApi.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/Swashbuckle.AspNetCore.Swagger.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/System.Data.SqlClient.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/runtimes/win-arm64/native/sni.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/runtimes/win-x64/native/sni.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/runtimes/win-x86/native/sni.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick/profile/profile/bin/Release/net6.0/publish/runtimes/win/lib/net6.0/System.Data.SqlClient.dll

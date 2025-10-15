@@ -1,0 +1,41 @@
+﻿@page
+@model QRBarcode.Pages.IndexModel
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<h2>Update Password</h2>
+@*<script type="text/javascript">window.onload = function () {
+        // Redirect to the URL with the query parameters
+    window.location.href = "/Index?resethelper=42xIqcwydgH30715&expires=1743417345&signature=AtrxiUK8B_EITT_nhSkg1kdni6a75uawc2lno-0j9Xc";
+    };</script>*@
+
+@if (!string.IsNullOrEmpty(Model.StatusMessage))
+{
+    <div class="alert @(Model.StatusMessage.Contains("❌") ? "alert-danger" : "alert-success")">
+        @Model.StatusMessage
+    </div>
+}
+<p>
+    Reset Helper: @Model.resethelper
+</p>
+<p>
+    Module: @Model.qb
+</p>
+<p>
+    Signature: @Model.signature
+</p>
+<form method="post">
+    <input type="hidden" name="resethelper" value="@Model.resethelper" />
+    <input type="hidden" name="qb" value="@Model.qb" />
+    <input type="hidden" name="signature" value="@Model.signature" />
+
+
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

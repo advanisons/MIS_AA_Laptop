@@ -1,0 +1,300 @@
+[
+  {
+    "ContainingType": "fileupload.Controllers.ImageUploadController",
+    "Method": "UpdateImage",
+    "RelativePath": "api/ImageUpload/UpdateImage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.KYCBankController",
+    "Method": "AadharImgUpdate",
+    "RelativePath": "api/KYCBank/AadharImgUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.KYCBankController",
+    "Method": "Aadharupdate",
+    "RelativePath": "api/KYCBank/Aadharupdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.KYCBankController",
+    "Method": "BankDetailUpdate",
+    "RelativePath": "api/KYCBank/BankDetailUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pbk",
+        "Type": "fileupload.Param.pKYCBank\u002BpBankDetail",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.KYCBankController",
+    "Method": "PanImgUpdate",
+    "RelativePath": "api/KYCBank/PanImgUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.KYCBankController",
+    "Method": "PanNoupdate",
+    "RelativePath": "api/KYCBank/PanNoupdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.PDIUploadController",
+    "Method": "PDIUpdateTC",
+    "RelativePath": "api/PDIUpload/PDIUpdateTC",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.PDIUploadController",
+    "Method": "PDIUpdateTC1",
+    "RelativePath": "api/PDIUpload/PDIUpdateTC1",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.PDIUploadController",
+    "Method": "PDIUpdateTC2",
+    "RelativePath": "api/PDIUpload/PDIUpdateTC2",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.PDIUploadController",
+    "Method": "PDIUpdateTC3",
+    "RelativePath": "api/PDIUpload/PDIUpdateTC3",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.PDIUploadController",
+    "Method": "PDIUpdateTC4",
+    "RelativePath": "api/PDIUpload/PDIUpdateTC4",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.PDIUploadController",
+    "Method": "PDIUpdateTC5",
+    "RelativePath": "api/PDIUpload/PDIUpdateTC5",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.PDIUploadController",
+    "Method": "PDIUpdateTC6",
+    "RelativePath": "api/PDIUpload/PDIUpdateTC6",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.PDIUploadController",
+    "Method": "PDIUploadPDI",
+    "RelativePath": "api/PDIUpload/PDIUploadPDI",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechActivityController",
+    "Method": "NewRequest",
+    "RelativePath": "api/RptechActivity/Activity",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechActivityController",
+    "Method": "ActivityDelete",
+    "RelativePath": "api/RptechActivity/ActivityDelete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pIN",
+        "Type": "fileupload.Param.pDeleteActivity",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechActivityController",
+    "Method": "GetNodes",
+    "RelativePath": "api/RptechActivity/ActivityTree",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pbc",
+        "Type": "fileupload.Param.pActvity",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechActivityController",
+    "Method": "ActivityUpadtestaus",
+    "RelativePath": "api/RptechActivity/ActivityUpadtestaus",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pIN",
+        "Type": "fileupload.Param.pActvityStatus",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechActivityController",
+    "Method": "GetRequestTrack",
+    "RelativePath": "api/RptechActivity/GetActivity",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pr",
+        "Type": "fileupload.Param.pActvity",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechActivityController",
+    "Method": "NewchildRequest",
+    "RelativePath": "api/RptechActivity/NewchildRequest",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechBTPriceController",
+    "Method": "BTPriceUpload",
+    "RelativePath": "api/RptechBTPrice/BTPriceUpload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechBTPriceController",
+    "Method": "DeleteBTPrice",
+    "RelativePath": "api/RptechBTPrice/DeleteBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "fileupload.Param.pRptechBTPrice\u002BpDeleteBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechBTPriceController",
+    "Method": "GetBTPrice",
+    "RelativePath": "api/RptechBTPrice/GetBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_grd",
+        "Type": "fileupload.Param.pRptechBTPrice\u002BpBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.RptechBTPriceController",
+    "Method": "UpdateStatusBTPrice",
+    "RelativePath": "api/RptechBTPrice/UpdateStatusBTPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "fileupload.Param.pRptechBTPrice\u002BpupdatestatusBTPrice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "fileupload.Controllers.ServerImageController",
+    "Method": "UpdateImage",
+    "RelativePath": "api/ServerImage/ServerImageUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

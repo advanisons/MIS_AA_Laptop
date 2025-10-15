@@ -1,0 +1,946 @@
+[
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "ChangePassword",
+    "RelativePath": "api/Account/ChangePassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pacp",
+        "Type": "masters.Param.pAccChangePassword",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "DeleteAccID",
+    "RelativePath": "api/Account/DeleteAccID",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pU",
+        "Type": "masters.Param.pDeleteAccid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "Discount",
+    "RelativePath": "api/Account/Discount",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pas",
+        "Type": "masters.Param.pDiscount",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "GetAccount",
+    "RelativePath": "api/Account/GetAccount",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pAcc",
+        "Type": "masters.Param.pAccount",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "GetAcctype",
+    "RelativePath": "api/Account/GetAcctype",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pac",
+        "Type": "masters.Param.pAcctype",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "SaveAccount",
+    "RelativePath": "api/Account/SaveAccount",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pas",
+        "Type": "masters.Param.pAccountsave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "SaveUserAccountMap",
+    "RelativePath": "api/Account/SaveUserAccountMap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "UpdateAccount",
+    "RelativePath": "api/Account/UpdateAccount",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pas",
+        "Type": "masters.Param.pAccountsave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.AccountController",
+    "Method": "UserAccMapDelete",
+    "RelativePath": "api/Account/UserAccMapDelete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pd",
+        "Type": "masters.Param.pUserAccMapDelete",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.EmployeeController",
+    "Method": "GetEmpDtlByUserID",
+    "RelativePath": "api/Employee/GetEmpDtlByUserID",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pedbu",
+        "Type": "masters.Param.pEmpDtlbyuserid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.EmployeeController",
+    "Method": "GetEmployeeDetails",
+    "RelativePath": "api/Employee/GetEmployeeDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pAcc",
+        "Type": "masters.Param.pEmployeeDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.EmployeeController",
+    "Method": "SaveEmployeeDetails",
+    "RelativePath": "api/Employee/SaveEmployeeDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.EmployeeController",
+    "Method": "UpdateEmployeeDetails",
+    "RelativePath": "api/Employee/UpdateEmployeeDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.GradeController",
+    "Method": "GetGrade",
+    "RelativePath": "api/Grade/GetGrade",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_grd",
+        "Type": "masters.Param.pGrade",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.GradeController",
+    "Method": "GradeSave",
+    "RelativePath": "api/Grade/GradeSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.GradeController",
+    "Method": "GradeUpdate",
+    "RelativePath": "api/Grade/GradeUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LabelTemplateController",
+    "Method": "GetRole",
+    "RelativePath": "api/LabelTemplate/GetLabelTemplate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_grd",
+        "Type": "masters.Param.pGetLabelTemplate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LabelTemplateController",
+    "Method": "SavelabelPrinting",
+    "RelativePath": "api/LabelTemplate/SavelabelPrinting",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_plps",
+        "Type": "masters.Param.pLabelTemplate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LabelTemplateController",
+    "Method": "UpdatelabelPrinting",
+    "RelativePath": "api/LabelTemplate/UpdatelabelPrinting",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_plpu",
+        "Type": "masters.Param.pLabelPrintingUpdate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "GenerateTrancation",
+    "RelativePath": "api/Location/GenerateTrancation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "GetState",
+    "RelativePath": "api/Location/GetState",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "masters.Param.pState",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "GetTransaction",
+    "RelativePath": "api/Location/GetTransaction",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pT",
+        "Type": "masters.Param.pTransaction",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "GetUserLocationRights",
+    "RelativePath": "api/Location/GetUserLocationRights",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pulr",
+        "Type": "masters.Param.pUserLocationRights",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "GetLocationList",
+    "RelativePath": "api/Location/LocationList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ploc",
+        "Type": "masters.Param.pLoation",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "GetLocationType",
+    "RelativePath": "api/Location/LocationType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ploctype",
+        "Type": "masters.Param.pLocationType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "SaveLocation",
+    "RelativePath": "api/Location/SaveLocation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "UpdateLocation",
+    "RelativePath": "api/Location/UpdateLocation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.LocationController",
+    "Method": "UserLocationRights",
+    "RelativePath": "api/Location/UserLocationRightsSAVE",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ModuleStatusController",
+    "Method": "GetStatusByStatusId",
+    "RelativePath": "api/ModuleStatus/GetStatusByStatusId",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pStatusByStatusId",
+        "Type": "masters.Param.pStatusByStatusId",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ModuleStatusController",
+    "Method": "ModulestatusUpdate",
+    "RelativePath": "api/ModuleStatus/ModulestatusUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pua",
+        "Type": "masters.Model.pModuleStatus",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.PartyTypeController",
+    "Method": "GetPartyType",
+    "RelativePath": "api/PartyType/GetPartyType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pt",
+        "Type": "masters.Param.pPartyType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.PartyTypeController",
+    "Method": "SavePartyType",
+    "RelativePath": "api/PartyType/SavePartyType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.PartyTypeController",
+    "Method": "UpdatePartyType",
+    "RelativePath": "api/PartyType/UpdatePartyType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.PrintTypeController",
+    "Method": "GetPrintType",
+    "RelativePath": "api/PrintType/GetPrintType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ppt",
+        "Type": "masters.Param.pPrintType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "SubCategorySave",
+    "RelativePath": "api/Product/BrandSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "BrandUpdate",
+    "RelativePath": "api/Product/BrandUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "ColorSave",
+    "RelativePath": "api/Product/ColorSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "ColorUpdate",
+    "RelativePath": "api/Product/ColorUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "GetQuotationProduct",
+    "RelativePath": "api/Product/GetQuotationProduct",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_proq",
+        "Type": "masters.Param.pQuotationproduct",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "ModelSave",
+    "RelativePath": "api/Product/ModelSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "ModelUpdate",
+    "RelativePath": "api/Product/ModelUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "GetProduct",
+    "RelativePath": "api/Product/Product",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_p",
+        "Type": "masters.Param.pProduct",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "DeletDuplicate",
+    "RelativePath": "api/Product/ProductDataDelete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pd",
+        "Type": "masters.Param.pProductDataDel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "GetProductElement",
+    "RelativePath": "api/Product/ProductElement",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_prd",
+        "Type": "masters.Param.pProductElement",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "ProductSave",
+    "RelativePath": "api/Product/ProductSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "ProductUpdate",
+    "RelativePath": "api/Product/ProductUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "SaveSegment",
+    "RelativePath": "api/Product/SaveSegment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductController",
+    "Method": "SegmentUpdate",
+    "RelativePath": "api/Product/SegmentUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductAttriController",
+    "Method": "GetPrdAttribute",
+    "RelativePath": "api/ProductAttri/GetPrdAttribute",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ppa",
+        "Type": "masters.Param.pPrdAttri",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductAttriController",
+    "Method": "MappingMatrixSave",
+    "RelativePath": "api/ProductAttri/MappingMatrixSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductAttriController",
+    "Method": "MgrGroupingSave",
+    "RelativePath": "api/ProductAttri/MgrGroupingSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductAttriController",
+    "Method": "MGRGrpislock",
+    "RelativePath": "api/ProductAttri/MGRGrpislock",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pd",
+        "Type": "masters.Param.pmgrgrplock",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductAttriController",
+    "Method": "SavePrdAttribute",
+    "RelativePath": "api/ProductAttri/SavePrdAttribute",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.ProductAttriController",
+    "Method": "UpdatePrdAttribute",
+    "RelativePath": "api/ProductAttri/UpdatePrdAttribute",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.RebSchemeMasterController",
+    "Method": "GetRebSchemeMaster",
+    "RelativePath": "api/RebSchemeMaster/GetRebSchemeMaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_prsm",
+        "Type": "masters.Param.prebmaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.RebSchemeMasterController",
+    "Method": "SlabMasterSave",
+    "RelativePath": "api/RebSchemeMaster/SlabMasterSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.RebSchemeMasterController",
+    "Method": "SlabMasterUpdate",
+    "RelativePath": "api/RebSchemeMaster/SlabMasterUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.RecordGroupsController",
+    "Method": "AddsinRecordGroup",
+    "RelativePath": "api/RecordGroups/AddsinRecordGroup",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_grd",
+        "Type": "masters.Param.pRecordGroup",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.RecordGroupsController",
+    "Method": "SaveRecordGroups",
+    "RelativePath": "api/RecordGroups/SaveRecordGroups",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.Registration",
+    "Method": "RegisttrationSave",
+    "RelativePath": "api/Registration/RegisttrationSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pls",
+        "Type": "masters.Param.pRegistration",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.SAPMatController",
+    "Method": "SaveSapMat",
+    "RelativePath": "api/SAPMat/SaveSapMat",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.SAPMatController",
+    "Method": "SaveSapMatMap",
+    "RelativePath": "api/SAPMat/SaveSapMatMap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.SAPMatController",
+    "Method": "UpdateSapMat",
+    "RelativePath": "api/SAPMat/UpdateSapMat",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.StkTypeController",
+    "Method": "GetStkType",
+    "RelativePath": "api/StkType/GetStkType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pstktype",
+        "Type": "masters.Param.pStktype",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.SubRecordGroupController",
+    "Method": "SubRecordGroupSave",
+    "RelativePath": "api/SubRecordGroup/SubRecordGroupSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pls",
+        "Type": "masters.Param.pSubRecordGroup",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.SubRecordGroupController",
+    "Method": "SubRecordGroupUpdate",
+    "RelativePath": "api/SubRecordGroup/SubRecordGroupUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pls",
+        "Type": "masters.Param.pSubRecordGroupUpdate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.TaxController",
+    "Method": "GetTaxDetails",
+    "RelativePath": "api/Tax/TaxDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_TD",
+        "Type": "masters.Param.pTax\u002BpTaxDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.UserMenuRightsController",
+    "Method": "DeletDuplicate",
+    "RelativePath": "api/UserMenuRights/DeletDuplicate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_ps",
+        "Type": "masters.Param.pDeleterow",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.UserMenuRightsController",
+    "Method": "GetUserMenuListSave",
+    "RelativePath": "api/UserMenuRights/GetUserMenuListSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_prums",
+        "Type": "masters.Param.pUserModuleMappingSave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.UserMenuRightsController",
+    "Method": "UserMenuRightsListUpdate",
+    "RelativePath": "api/UserMenuRights/UserMenuRightsListUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "masters.Controllers.UserMenuRightsController",
+    "Method": "UserMenuUpdate",
+    "RelativePath": "api/UserMenuRights/UserMenuUpdate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pua",
+        "Type": "masters.Param.pAddUpDel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

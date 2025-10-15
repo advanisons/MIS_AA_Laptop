@@ -1,0 +1,66 @@
+[
+  {
+    "ContainingType": "brick_api.Controllers.DashBoard.DashboardController",
+    "Method": "DashboardChart",
+    "RelativePath": "api/Dashboard/ChartDetail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pdb",
+        "Type": "reportengine.Param.pDashboard",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "brick_api.Controllers.DashBoard.DashboardController",
+    "Method": "Dashboard",
+    "RelativePath": "api/Dashboard/Dashboard",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pdb",
+        "Type": "reportengine.Param.pDashboard",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "reportengine.Controllers.ReportEngineController",
+    "Method": "ReportEngine",
+    "RelativePath": "api/ReportEngine/ReportEngine",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_pmre",
+        "Type": "reportengine.Param.pReportEngine",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "reportengine.Controllers.ReportEngineController",
+    "Method": "GetReports",
+    "RelativePath": "api/ReportEngine/Reports",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_preport",
+        "Type": "reportengine.Param.pReportEnginedtl",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

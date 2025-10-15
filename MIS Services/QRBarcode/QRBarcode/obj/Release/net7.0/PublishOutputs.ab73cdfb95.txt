@@ -1,0 +1,17 @@
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\QRBarcode.exe
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\appsettings.Development.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\appsettings.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\QRBarcode.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\QRBarcode.deps.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\QRBarcode.runtimeconfig.json
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\QRBarcode.pdb
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\NETCoreBarcode.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\Newtonsoft.Json.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\runtimes\win-arm64\native\sni.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\runtimes\win-x64\native\sni.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\runtimes\win-x86\native\sni.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\Clib.dll
+C:\MISV2\MIS Services\QRBarcode\QRBarcode\obj\Release\net7.0\PubTmp\Out\Clib.pdb

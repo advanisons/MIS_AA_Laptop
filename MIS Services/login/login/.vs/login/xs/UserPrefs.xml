@@ -1,0 +1,53 @@
+﻿<Properties StartupConfiguration="{8F0361D5-4AF4-4F57-9750-7E023A215F3C}|profile">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/dj/Api/brick_services/login/login/Controllers/ServerController.cs" relfile="login/Controllers/ServerController.cs" line="454" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/login/login/Controllers/LoginController.cs" relfile="login/Controllers/LoginController.cs" line="265" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/login/login/Controllers/MenuController.cs" relfile="login/Controllers/MenuController.cs" line="29" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/login/login/Controllers/ResetPasswordController.cs" relfile="login/Controllers/ResetPasswordController.cs" line="190" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/login/login/Controllers/ResetPasswordController.cs" relfile="login/Controllers/ResetPasswordController.cs" line="49" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/login/login/Controllers/ResetPasswordController.cs" relfile="login/Controllers/ResetPasswordController.cs" line="24" column="1" />
+      <Breakpoint file="/Users/dj/Api/brick_services/login/login/Controllers/ResetPasswordController.cs" relfile="login/Controllers/ResetPasswordController.cs" line="66" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.login PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workbench ActiveDocument="login/Controllers/ResetPasswordController.cs">
+    <Files>
+      <File FileName="login/Program.cs" />
+      <File FileName="login/Controllers/ServerController.cs" />
+      <File FileName="login/Model/mServer.cs" />
+      <File FileName="login/Controllers/MenuController.cs" />
+      <File FileName="login/Controllers/LicenseController.cs" />
+      <File FileName="login/checkduplicate.cs" />
+      <File FileName="login/Param/pServer.cs" />
+      <File FileName="login/Param/pLogin.cs" />
+      <File FileName="login/Controllers/ResetPasswordController.cs" Line="138" Column="36" />
+      <File FileName="login/Controllers/LoginController.cs" />
+      <File FileName="login/Param/pResetPassword.cs" />
+      <File FileName="login/appsettings.json" />
+      <File FileName="login/LoginCommanClass.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="login" expanded="True">
+            <Node name="login" expanded="True" selected="True">
+              <Node name="Dependencies" expanded="True">
+                <Node name="FrameworkReferences" expanded="True" />
+                <Node name="PackageDependencies" expanded="True" />
+              </Node>
+              <Node name="Controllers" expanded="True" />
+              <Node name="Helper" expanded="True" />
+              <Node name="Model" expanded="True" />
+              <Node name="Param" expanded="True" />
+              <Node name="appsettings.json" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

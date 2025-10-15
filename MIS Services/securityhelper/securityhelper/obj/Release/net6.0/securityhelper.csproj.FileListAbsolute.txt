@@ -1,0 +1,36 @@
+/Users/dj/Projects/securityhelper/bin/Release/net6.0/securityhelper.deps.json
+/Users/dj/Projects/securityhelper/bin/Release/net6.0/securityhelper.dll
+/Users/dj/Projects/securityhelper/bin/Release/net6.0/securityhelper.pdb
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/securityhelper.csproj.AssemblyReference.cache
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/securityhelper.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/securityhelper.AssemblyInfoInputs.cache
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/securityhelper.AssemblyInfo.cs
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/securityhelper.csproj.CoreCompileInputs.cache
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/securityhelper.dll
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/refint/securityhelper.dll
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/securityhelper.pdb
+/Users/dj/Projects/securityhelper/obj/Release/net6.0/ref/securityhelper.dll
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/securityhelper.deps.json
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/securityhelper.dll
+/Users/dj/Api/brick_services/securityhelper/bin/Release/net6.0/securityhelper.pdb
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/securityhelper.csproj.AssemblyReference.cache
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/securityhelper.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/securityhelper.AssemblyInfoInputs.cache
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/securityhelper.AssemblyInfo.cs
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/securityhelper.csproj.CoreCompileInputs.cache
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/securityhelper.dll
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/refint/securityhelper.dll
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/securityhelper.pdb
+/Users/dj/Api/brick_services/securityhelper/obj/Release/net6.0/ref/securityhelper.dll
+C:\MIS Services\securityhelper\securityhelper\bin\Release\net6.0\securityhelper.deps.json
+C:\MIS Services\securityhelper\securityhelper\bin\Release\net6.0\securityhelper.dll
+C:\MIS Services\securityhelper\securityhelper\bin\Release\net6.0\securityhelper.pdb
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\securityhelper.csproj.AssemblyReference.cache
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\securityhelper.GeneratedMSBuildEditorConfig.editorconfig
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\securityhelper.AssemblyInfoInputs.cache
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\securityhelper.AssemblyInfo.cs
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\securityhelper.csproj.CoreCompileInputs.cache
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\securityhelper.dll
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\refint\securityhelper.dll
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\securityhelper.pdb
+C:\MIS Services\securityhelper\securityhelper\obj\Release\net6.0\ref\securityhelper.dll

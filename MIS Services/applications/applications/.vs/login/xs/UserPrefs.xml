@@ -1,0 +1,24 @@
+﻿<Properties StartupConfiguration="{8F0361D5-4AF4-4F57-9750-7E023A215F3C}|profile">
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.login PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="login/Controllers/MenuController.cs">
+    <Files>
+      <File FileName="login/Controllers/LoginController.cs" Line="159" Column="69" />
+      <File FileName="login/Program.cs" />
+      <File FileName="login/Controllers/LoginController (copy).cs" Line="135" Column="1" />
+      <File FileName="login/Param/pLogin.cs" Line="21" Column="10" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="login" expanded="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

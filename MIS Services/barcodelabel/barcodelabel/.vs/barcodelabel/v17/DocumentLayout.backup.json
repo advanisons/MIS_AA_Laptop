@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MISV2\\MIS Services\\barcodelabel\\barcodelabel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1845FE5-437E-4ACF-B7C7-EB55767F2F12}|barcodelabel\\barcodelabel.csproj|c:\\misv2\\mis services\\barcodelabel\\barcodelabel\\barcodelabel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1845FE5-437E-4ACF-B7C7-EB55767F2F12}|barcodelabel\\barcodelabel.csproj|solutionrelative:barcodelabel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\MISV2\\MIS Services\\barcodelabel\\barcodelabel\\barcodelabel\\Program.cs",
+              "RelativeDocumentMoniker": "barcodelabel\\Program.cs",
+              "ToolTip": "C:\\MISV2\\MIS Services\\barcodelabel\\barcodelabel\\barcodelabel\\Program.cs",
+              "RelativeToolTip": "barcodelabel\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T06:32:29.862Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

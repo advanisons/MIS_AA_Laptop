@@ -1,0 +1,193 @@
+﻿@page
+@model QRBarcode.Pages.Rptech.RptPrintScanModel
+@{
+    ViewData["Title"] = "QR Redirect Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Beside Details</title>
+    <style>
+        body {
+            font-size: 11px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            all: unset; /* removes all styles applied by the container */
+        }
+
+        .label-box {
+            /*  border: 1px solid black */;
+            width: 75mm; /* sticker width */
+            height: 50mm; /* sticker height */
+            padding-top: 3mm;
+            padding-left: 2mm;
+            padding-right: 3mm;
+            padding-bottom: 1mm;
+            font-family: Verdana;
+            box-sizing: border-box;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+          
+            vertical-align: top;
+        }
+
+        .company-logo img {
+            width: 35px;
+            height: auto;
+            float: right;
+        }
+
+        .qr {
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        /* Adjust QR size */
+        #qrcode {
+               width: 30mm;
+                    height: 30mm;
+            margin: auto;
+        }
+
+       
+
+        button.print-button {
+            width: 40px;
+            height: 50px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            margin-left: 50%;
+        }
+
+            span.print-icon, span.print-icon::before, span.print-icon::after, button.print-button:hover .print-icon::after {
+                border: solid 3px black;
+            }
+
+        span.print-icon {
+            position: relative;
+            display: inline-block;
+            padding: 0;
+            margin-top: 20%;
+            width: 60%;
+            height: 35%;
+            background: #fff;
+            border-radius: 20% 20% 0 0;
+        }
+
+            span.print-icon::before {
+                content: " ";
+                position: absolute;
+                bottom: 100%;
+                left: 12%;
+                right: 12%;
+                height: 110%;
+                transition: height .2s .15s;
+            }
+
+            span.print-icon::after {
+                content: " ";
+                position: absolute;
+                top: 55%;
+                left: 12%;
+                right: 12%;
+                height: 0%;
+                background: #fff;
+                background-repeat: no-repeat;
+                background-size: 70% 90%;
+                background-position: center;
+                background-image: linear-gradient( to top, #fff 0, #fff 14%, #333 14%, #333 28%, #fff 28%, #fff 42%, #333 42%, #333 56%, #fff 56%, #fff 70%, #333 70%, #333 84%, #fff 84%, #fff 100% );
+                transition: height .2s, border-width 0s .2s, width 0s .2s;
+            }
+
+        button.print-button:hover .print-icon::before {
+            height: 0px;
+            transition: height .2s;
+        }
+
+        button.print-button:hover .print-icon::after {
+            height: 120%;
+            transition: height .2s .15s, border-width 0s .16s;
+        }
+       
+
+
+    </style>
+</head>
+<body>
+    <button class="print-button" onclick="window.print()">
+        <span class="print-icon"></span>
+    </button>
+
+    <div class="label-box">
+        <table>
+            <!-- Top section: Company + QR -->
+           @*  <tr>
+                
+                <td class="company-logo">
+                    <img src="https://fileupload.hkitechnologies.com/Resources/Images/whitelabellogo/rplogo.png" alt="CompanyImg">
+                </td>
+            </tr> *@
+
+            <!-- Details + QR in same row -->
+            <tr style="LINE-HEIGHT: 1.1;">
+                <td style="font-size: 11px;">
+                    <b>MFG By:</b>@Model.TableData.Rows[0]["MFGBY"]<br>
+                    <b>Country of origin:</b> @Model.TableData.Rows[0]["COUNTRYOFORIGIN"]<br>
+                    <b>MFG Month &amp; Year:</b> @Model.TableData.Rows[0]["MFG_MONTH_YEAR"] <br>
+                    <b>SKU:</b> @Model.TableData.Rows[0]["SKU"]<br>
+                    <b>Net Qty:</b> @Model.TableData.Rows[0]["QTY"]
+
+                </td>
+                <td class="qr">
+                 
+                    <div id="qrcode-@Model.TableData.Rows[0]["QR_CODE"].ToString().Replace(" ", "").Replace("/", "").Replace(":", "")"
+                         class="qrcode"
+                        
+                         data-qrtext="@($"https://qr.rptechindia.com/?q={Model.TableData.Rows[0]["QR_CODE"]}")">
+                    </div>
+                </td>
+            </tr>
+
+            <!-- Bottom section: full width -->
+            <tr style="LINE-HEIGHT: 1.1;">
+                <td colspan="2" style="text-align:left;font-size:11px">
+                                      
+                    <b>Imp By :</b> @Model.TableData.Rows[0]["IMPBY"]<br>
+                    <b>MRP :</b> @Model.TableData.Rows[0]["MRP"]<br>
+                    <b>Customer support Email id :</b> @Model.TableData.Rows[0]["EMAIL"]<br>
+                    <b>Customer support Tel no.:</b>@Model.TableData.Rows[0]["MOBILE"]<br>
+                    <i>For other related information please scan QR code.</i>
+                    
+                </td>
+            </tr>
+        </table>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            document.querySelectorAll(".qrcode").forEach(function (el) {
+                var text = el.getAttribute("data-qrtext");
+                new QRCode(el, {
+                    text: text,
+                    width: 66, 
+                    height: 66
+                });
+            });
+        });
+    </script>
+</body>
+</html>

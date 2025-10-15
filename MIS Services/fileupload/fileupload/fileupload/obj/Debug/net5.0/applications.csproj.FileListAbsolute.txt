@@ -1,0 +1,7 @@
+/Users/dj/Api/brick_services/applications/applications/obj/Debug/net5.0/applications.csproj.AssemblyReference.cache
+/Users/dj/Api/brick_services/applications/applications/obj/Debug/net5.0/applications.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dj/Api/brick_services/applications/applications/obj/Debug/net5.0/applications.AssemblyInfoInputs.cache
+/Users/dj/Api/brick_services/applications/applications/obj/Debug/net5.0/applications.AssemblyInfo.cs
+/Users/dj/Api/brick_services/applications/applications/obj/Debug/net5.0/applications.csproj.CoreCompileInputs.cache
+/Users/dj/Api/brick_services/applications/applications/obj/Debug/net5.0/applications.MvcApplicationPartsAssemblyInfo.cs
+/Users/dj/Api/brick_services/applications/applications/obj/Debug/net5.0/applications.MvcApplicationPartsAssemblyInfo.cache

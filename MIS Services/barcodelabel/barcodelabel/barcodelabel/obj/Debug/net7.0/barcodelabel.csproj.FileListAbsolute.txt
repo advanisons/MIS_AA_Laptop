@@ -1,0 +1,135 @@
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/appsettings.Development.json
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/appsettings.json
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/barcodelabel
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/barcodelabel.deps.json
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/barcodelabel.runtimeconfig.json
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/barcodelabel.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/barcodelabel.pdb
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/Microsoft.OpenApi.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/runtimes/win-arm64/native/sni.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/runtimes/win-x64/native/sni.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/runtimes/win-x86/native/sni.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/runtimes/unix/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/runtimes/win/lib/net6.0/System.Data.SqlClient.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/clib.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/DataAccessLibrary.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/dataclass.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/globalservices.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/clib.pdb
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/DataAccessLibrary.pdb
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/globalservices.pdb
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/bin/Debug/net7.0/dataclass.pdb
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.csproj.AssemblyReference.cache
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.AssemblyInfoInputs.cache
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.AssemblyInfo.cs
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.csproj.CoreCompileInputs.cache
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.MvcApplicationPartsAssemblyInfo.cs
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.MvcApplicationPartsAssemblyInfo.cache
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/staticwebassets/msbuild.barcodelabel.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/staticwebassets/msbuild.build.barcodelabel.props
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.barcodelabel.props
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.barcodelabel.props
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/staticwebassets.pack.json
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/staticwebassets.build.json
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/staticwebassets.development.json
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/scopedcss/bundle/barcodelabel.styles.css
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.csproj.CopyComplete
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/refint/barcodelabel.dll
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.pdb
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/barcodelabel.genruntimeconfig.cache
+/Users/dj/Api/brick_services/barcodelabel/barcodelabel/obj/Debug/net7.0/ref/barcodelabel.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\appsettings.Development.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\appsettings.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.staticwebassets.endpoints.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.exe
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.deps.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.runtimeconfig.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.pdb
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\System.Data.SqlClient.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\DataAccessLibrary.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\dataclass.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\globalservices.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\DataAccessLibrary.pdb
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.csproj.AssemblyReference.cache
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.GeneratedMSBuildEditorConfig.editorconfig
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.AssemblyInfoInputs.cache
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.AssemblyInfo.cs
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.csproj.CoreCompileInputs.cache
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.MvcApplicationPartsAssemblyInfo.cs
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.MvcApplicationPartsAssemblyInfo.cache
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\scopedcss\bundle\barcodelabel.styles.css
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets.build.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets.development.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets\msbuild.barcodelabel.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets\msbuild.barcodelabel.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets\msbuild.build.barcodelabel.props
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.barcodelabel.props
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.barcodelabel.props
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets.pack.json
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodel.CB3291B3.Up2Date
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\refint\barcodelabel.dll
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.pdb
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.genruntimeconfig.cache
+C:\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\ref\barcodelabel.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\appsettings.Development.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\appsettings.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.staticwebassets.endpoints.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.exe
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.deps.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.runtimeconfig.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\barcodelabel.pdb
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\DataAccessLibrary.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\dataclass.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\globalservices.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\bin\Debug\net7.0\DataAccessLibrary.pdb
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.csproj.AssemblyReference.cache
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.GeneratedMSBuildEditorConfig.editorconfig
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.AssemblyInfoInputs.cache
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.AssemblyInfo.cs
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.csproj.CoreCompileInputs.cache
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.MvcApplicationPartsAssemblyInfo.cs
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.MvcApplicationPartsAssemblyInfo.cache
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\scopedcss\bundle\barcodelabel.styles.css
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets.build.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets.development.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodel.CB3291B3.Up2Date
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\refint\barcodelabel.dll
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.pdb
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\barcodelabel.genruntimeconfig.cache
+C:\MISV2\MIS Services\barcodelabel\barcodelabel\barcodelabel\obj\Debug\net7.0\ref\barcodelabel.dll
